@@ -1,0 +1,30 @@
+[rep 5] training maps and placements reloaded 8s
+[rep 5] cnn_none trained (428,753 params, final loss 0.2742) 597s
+[rep 5] cnn_wind trained (428,897 params, final loss 0.2430) 1340s
+[rep 5] cnn_phys trained (428,753 params, final loss 0.3284) 2461s
+[rep 5] cnn_both trained (428,897 params, final loss 0.2658) 3786s
+[rep 5] regime delhi_winter done 4356s (max pairing difference so far 9.6e-07)
+[rep 5] regime delhi_monsoon done 4888s (max pairing difference so far 9.6e-07)
+[rep 5] regime delhi_postmonsoon done 5275s (max pairing difference so far 9.6e-07)
+[rep 5] regime mumbai_all done 5602s (max pairing difference so far 2.3e-06)
+[rep 5] regime winter_rot30 done 5952s (max pairing difference so far 2.3e-06)
+[rep 5] regime winter_rot60 done 6308s (max pairing difference so far 2.3e-06)
+[rep 5] regime winter_rot90 done 6663s (max pairing difference so far 2.3e-06)
+[rep 5] regime winter_rot180 done 7021s (max pairing difference so far 2.3e-06)
+[rep 5] regime relocated_city done 7386s (max pairing difference so far 2.3e-06)
+[rep 5] finished in 7386s
+[rep 6] training maps and placements reloaded 19s
+[rep 6] cnn_none trained (428,753 params, final loss 0.2576) 979s
+[rep 6] cnn_wind trained (428,897 params, final loss 0.2762) 1838s
+[rep 6] cnn_phys trained (428,753 params, final loss 0.3073) 2639s
+[rep 6] cnn_both trained (428,897 params, final loss 0.3000) 3395s
+[rep 6] regime delhi_winter done 3683s (max pairing difference so far 2.1e-07)
+[rep 6] regime delhi_monsoon done 3995s (max pairing difference so far 2.1e-07)
+[rep 6] regime delhi_postmonsoon done 4275s (max pairing difference so far 2.1e-07)
+[rep 6] regime mumbai_all done 4534s (max pairing difference so far 3.2e-06)
+[rep 6] regime winter_rot30 done 4786s (max pairing difference so far 3.2e-06)
+[rep 6] regime winter_rot60 done 5048s (max pairing difference so far 4.5e-06)
+[rep 6] regime winter_rot90 done 5285s (max pairing difference so far 7.6e-06)
+[rep 6] regime winter_rot180 done 5522s (max pairing difference so far 7.6e-06)
+[rep 6] regime relocated_city done 5770s (max pairing difference so far 7.6e-06)
+[rep 6] finished in 5770s

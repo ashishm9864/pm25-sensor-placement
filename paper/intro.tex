@@ -1,0 +1,15 @@
+\section{Introduction}
+
+Indian cities are filling the gaps between expensive regulatory monitors with low-cost particulate sensors. A Delhi study built fine-grained pollution maps from 28 custom low-cost sensors~\citep{iyer2022}. Network-design work for Surat and Mumbai optimises mixed networks of low-cost sensors and reference monitors under a budget~\citep{ajnoti2024}. Once a city can afford only $p$ sensors, it must decide where they go, so that the whole pollution map can be rebuilt from their readings.
+
+The standard data-driven answer has two steps. Past maps are compressed into a few dominant spatial patterns by proper orthogonal decomposition (POD). Sensors then go where QR factorisation with column pivoting says those patterns are best told apart~\citep{manohar2018,drmac2016}. Noise-aware greedy variants~\citep{klishin2023} and Bayesian optimal design~\citep{alexanderian2021,krause2008} refine the idea, and the PySensors library packages several of them~\citep{karnik2025}. For PM\textsubscript{2.5}, Kelp et al.\ applied QR pivoting to the modes of a multiresolution dynamic mode decomposition (mrDMD) of 11 to 17 years of daily PM\textsubscript{2.5} from a data-fusion product that blends monitors, satellite aerosol optical depth, land use and model output. They placed sensors first across the contiguous United States~\citep{kelp2022} and then in four US cities, with a cost term that favours low-income and nonwhite neighbourhoods~\citep{kelp2023}.
+
+Two recent lines of work question the approach. Learned reconstructors can do better from evenly spread sensors than from QR or D-optimal ones~\citep{li2026}, and sensor positions can be learned together with the reconstructor~\citep{ma2025,abid2019}. Neural reconstructors such as the Voronoi-tessellation CNN~\citep{fukami2021} accept any sensor layout. QR-based interpolation is also known to be fragile under noise~\citep{peherstorfer2020}.
+
+A city needs to know, before buying sensors, whether a network designed from one season will still beat a plain grid in the others. This paper tests that, in a setting where every quantity can be checked. Earlier PM\textsubscript{2.5} placement studies chose sites from long records of real data; this paper instead asks when such a choice pays off, and adds three things:
+\begin{itemize}\itemsep1pt
+\item controlled experiments that explain when QR beats a grid: rotating and narrowing the seasonal wind rose (from ERA5), and varying how persistent the emission sources are;
+\item realistic low-cost sensor errors (unit-to-unit gain and a humidity-dependent bias), and placements paired with reconstructors: eleven placement strategies, including a greedy minimax design (Algorithm~\ref{alg:minimax}), against nine reconstructors, from least squares to a physics-informed neural network;
+\item tests on held-out years of real data: CAMS PM\textsubscript{2.5} fields, and \V{v1_st|n_kept} reference monitors of Delhi NCR, where stations chosen from 2025 data must rebuild the other stations in 2026.
+\end{itemize}
+Appendices hold a network ablation, a check of uncertainty calibration and a stress test of a closed-form risk formula.

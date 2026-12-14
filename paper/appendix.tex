@@ -1,0 +1,14 @@
+\section{Proofs of the error decomposition}\label{app:proofs}
+
+Write a map as $\mathbf x=\boldsymbol\mu+\Psi_r\mathbf a+\mathbf r_\perp$ with $\Psi_r^\top\mathbf r_\perp=0$, and the readings as $\mathbf y=C\mathbf x+\mathbf n$ with $\E\mathbf n=0$ and $\E\mathbf n\mathbf n^\top=\sigma^2I$. Let $A=C\Psi_r$. Both reconstructors have the form $\hat{\mathbf x}=\boldsymbol\mu+\Psi_r M(\mathbf y-C\boldsymbol\mu)$ for a matrix $M$, and $\mathbf y-C\boldsymbol\mu=A\mathbf a+C\mathbf r_\perp+\mathbf n$, so
+\[
+\hat{\mathbf x}-\mathbf x=\Psi_r\big[(MA-I)\mathbf a+MC\mathbf r_\perp+M\mathbf n\big]-\mathbf r_\perp .
+\]
+The bracketed vector lies in the span of $\Psi_r$ and $\mathbf r_\perp$ is orthogonal to it; $\Psi_r$ has orthonormal columns. By Pythagoras, and because $\mathbf n$ has zero mean and is independent of the map,
+\[
+\E_{\mathbf n}\|\hat{\mathbf x}-\mathbf x\|^2=\|\mathbf r_\perp\|^2+\|(MA-I)\mathbf a+MC\mathbf r_\perp\|^2+\sigma^2\|M\|_F^2 .
+\]
+
+\paragraph{Proposition~\ref{prop:ls}.} For least squares $M=A^+$. If $A$ has full column rank, $A^+A=I$, so the middle term is $\|A^+C\mathbf r_\perp\|^2$ and the last is $\sigma^2\|A^+\|_F^2$.
+
+\paragraph{Proposition~\ref{prop:bayes}.} For the Bayesian posterior mean with prior covariance $\Lambda$ on $\mathbf a$, $M=K'=\Lambda A^\top(A\Lambda A^\top+\sigma^2I)^{-1}$, which gives the stated decomposition directly. The posterior covariance is $P=(\Lambda^{-1}+A^\top A/\sigma^2)^{-1}$; by the Woodbury identity $P=\Lambda-\Lambda A^\top(A\Lambda A^\top+\sigma^2I)^{-1}A\Lambda=(I-K'A)\Lambda$, so $I-K'A=P\Lambda^{-1}$.

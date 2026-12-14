@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the preprint below."
+title: "pm25-sensor-placement: code, data and results for 'When does smart sensor placement lose to a uniform grid?'"
+authors:
+  - family-names: Murarka
+    given-names: Ashish
+    affiliation: "Jayshree Periwal International School, Jaipur, India"
+doi: 10.5281/zenodo.25192070
+version: "1.0.0"
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/ashishm9864/pm25-sensor-placement"
+keywords:
+  - sensor placement
+  - PM2.5
+  - air quality
+  - proper orthogonal decomposition
+  - QR pivoting
+  - physics-informed neural network
+  - Gaussian process
+  - low-cost sensors
+  - Delhi
+preferred-citation:
+  type: article
+  title: "When does smart sensor placement lose to a uniform grid? Real seasonal winds, low-cost sensor errors, robust design and neural reconstruction for urban PM2.5 networks"
+  authors:
+    - family-names: Murarka
+      given-names: Ashish
+      affiliation: "Jayshree Periwal International School, Jaipur, India"
+  year: 2026
+  month: 12
+  notes: "Preprint, version 1"
+  url: "https://github.com/ashishm9864/pm25-sensor-placement"

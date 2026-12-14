@@ -1,0 +1,7 @@
+{
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.076&longitude=72.8777&start_date=2022-01-01&end_date=2024-12-31&models=era5&timezone=Asia%2FKolkata&hourly=wind_speed_10m,wind_direction_10m,relative_humidity_2m&wind_speed_unit=kmh",
+  "retrieved_utc": "2026-12-11T02:55:34+00:00",
+  "sha256": "a9bcb30908d72fc1fecf41e1e927038d0b008d4ba8797af8bd0aeb7c10d237d4",
+  "bytes": 795632,
+  "licence": "ERA5 via Open-Meteo, CC BY 4.0. Generated using Copernicus Climate Change Service information; Open-Meteo (Zippenfenig 2023, doi:10.5281/zenodo.7970649)."
+}

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# scratch and development-only outputs (synthetic wind roses; not results)
+.cache/
+results_dev/
+results/unsteady_lam1.csv
+
+# LaTeX build files (the compiled PDF is attached to the release and the Zenodo record)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/main.pdf
+paper/main.txt
+paper/build.log
+paper/doc_sections.json
+paper/doc_v1*.md
+paper/blobs.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

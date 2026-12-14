@@ -1,0 +1,56 @@
+% Tables 1-2 (version 1): every value is a macro from numbers.tex / numbers_v1.tex
+\begin{table}[t]
+\centering
+\caption{Hierarchy of impact: how much each factor moves the normalised RMSE ($p=36$, empirical-Bayes POD and Delhi winter unless stated; mean and 95\% CI over $n$ replicates).}
+\label{tab:impact}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcl@{}}
+\toprule
+Factor & Comparison & $n$ & Change in error \\
+\midrule
+Reconstructor & worst against best of eight (all but least squares) & \V{v1_reps} & \VC{v1_impact|reconstructor}\,\% \\
+Source persistence & grid over QR, 0 against 5 hotspots fixed & 10 & \V{emb|ratio|0|delhi_winter|36} $\to$ \V{emb|ratio|5|delhi_winter|36} \\
+Random sites & random against the best structured placement & 10 & \VC{random_excess|36|delhi_winter}\,\% \\
+Wind shift & QR, winter rose turned by $90^\circ$ & 10 & \VC{shift_increase|36|qr|winter_rot90}\,\% \\
+ & QR, real monsoon & 10 & \VC{shift_increase|36|qr|delhi_monsoon}\,\% \\
+Sensor quality & QR, 15\% vs 1\% noise (risk formula) & 10 & \VC{v1_impact|sensor_noise}\,\% \\
+Structured placement & worst against best of ten & 10 & \VC{spread|36|delhi_winter}\,\% \\
+\quad over $\kappa$, $\lambda$ & worst against best of five, 20 settings & 3 & \V{v1_sweeprange|36|spread|min}--\V{v1_sweeprange|36|spread|max}\,\% \\
+Siting error & grid sites moved 200--500\,m & 3 & \VC{v1_sweep|jitter_excess|0.2|1.0|delhi_winter|36}\,\% \\
+Wind history & unsteady against steady maps, $\lambda=1$\,h$^{-1}$ & 5 & \VC{v1_impact|wind_history}\,\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Master table of the main results (mean and 95\% CI over $n$ replicates; the Delhi NCR rows are one test year).}
+\label{tab:master}
+\small
+\begin{tabular}{@{}p{0.5\textwidth}cp{0.37\textwidth}@{}}
+\toprule
+Result & $n$ & Value \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Synthetic city, real winds ($p=36$)}} \\
+Grid over QR error, in season / after $90^\circ$ / monsoon & 10 & \V{grid_over_qr|36|delhi_winter} / \V{grid_over_qr|36|winter_rot90} / \V{grid_over_qr|36|delhi_monsoon} \\
+Spread among structured placements, Delhi winter & 10 & \VC{spread|36|delhi_winter}\,\% \\
+Grid over QR with all hotspots fixed, in season / $180^\circ$ & 10 & \VC{emb|ratio|5|delhi_winter|36} / \V{emb|ratio|5|winter_rot180|36} \\
+Grid and QR equivalent within $\pm5\%$ (regimes) & 10 & \V{tost_count|36} of \V{tost_total|36} \\
+PI-VCNN error reduction over Bayesian POD, all regimes and budgets & \V{v1_reps} & \VC{v1_abl|gain_cnn_both}\,\% \\
+\quad same network, wind input only / physics loss only (all budgets) & \V{v1_reps} & \VC{v1_abl|gain_cnn_wind} / \VC{v1_abl|gain_cnn_phys}\,\% \\
+Wind-matched POD error reduction, all regimes and budgets & \V{v1_reps} & \VC{v1_abl|gain_pod_wind}\,\% \\
+Error above Bayesian POD, Delhi winter: isotropic kriging / wind-aligned kriging / Green's GP & \V{v1_reps} & \V{v1_loss|kriging|36|delhi_winter} / \V{v1_loss|kriging_aniso|36|delhi_winter} / \V{v1_loss|gp_green|36|delhi_winter}\,\% \\
+PI-VCNN error reduction in the relocated city & \V{v1_reps} & \VC{v1_gain|cnn_both|36|relocated_city}\,\% \\
+90\% interval coverage, Bayesian POD, in season / shifted & \V{v1_reps} & \V{v1_cal|cov90|bayes_eb|in_season} / \V{v1_cal|cov90|bayes_eb|shifted}\,\% \\
+Risk formula, mean absolute error (exact model) & 10 & \VC{stress|exact|mae} \\
+\multicolumn{3}{@{}l}{\textit{CAMS, held-out years ($p=16$)}} \\
+Grid over QR, winter / monsoon & 10 & \V{cams_grid_over_qr|16|test_winter} / \V{cams_grid_over_qr|16|test_monsoon} \\
+\quad 90\% interval in winter (equivalence test) & 10 & \V{cams_tost|16|test_winter|lo}--\V{cams_tost|16|test_winter|hi}, undetermined \\
+Worst-season error: minimax / Ledoit--Wolf minimax / A-optimal & 10 & \V{cams_minimax_diagnostic|16|minimax|heldout} / \V{cams_minimax_diagnostic|16|minimax_lw|heldout} / \V{cams_minimax_diagnostic|16|aopt|heldout} \\
+\multicolumn{3}{@{}l}{\textit{Delhi NCR monitors, 2026 ($p=12$, Bayesian POD)}} \\
+QR / A-optimal / spread-out / random (mean) & -- & \V{v1_st|12|qr|year|bayes_eb} / \V{v1_st|12|aopt|year|bayes_eb} / \V{v1_st|12|spread|year|bayes_eb} / \V{v1_st|12|random|year|bayes_eb} \\
+90\% interval coverage & -- & \V{v1_stcal|cov90|year|bayes_eb}\,\% \\
+\bottomrule
+\end{tabular}
+\end{table}

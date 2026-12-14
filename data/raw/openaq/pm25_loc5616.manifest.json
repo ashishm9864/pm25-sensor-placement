@@ -1,0 +1,3008 @@
+{
+ "location_id": 5616,
+ "retrieved_utc": "2026-12-11T08:01:47+00:00",
+ "source": "https://openaq-data-archive.s3.amazonaws.com/",
+ "licence": "OpenAQ archive (AWS Open Data); data from CPCB/DPCC",
+ "files": [
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250219.csv.gz",
+   "sha256": "f139860df94fe280f0a3cf67210cd7832b5f337d2e837fa687d08ef972ede38b",
+   "bytes": 7094
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250220.csv.gz",
+   "sha256": "3df990fe6577f572c57a6979679d23eeffcbccb0d5d6f0fb9d358f7eb85f126e",
+   "bytes": 7107
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250221.csv.gz",
+   "sha256": "be642ef6db4c4e74b0fec85f94cb358917b563ccc166eaec0fb2d75dbc92f6c7",
+   "bytes": 6713
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250222.csv.gz",
+   "sha256": "a8b2d470a2581239eaa9fcdf1ffdc30763378523c608f6957a719b952dcefd82",
+   "bytes": 7390
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250223.csv.gz",
+   "sha256": "f215c9eef39f13c3e10a2ca53b57fc1310edc7a3b5393b64e5df73d186bdaaba",
+   "bytes": 7420
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250224.csv.gz",
+   "sha256": "490ce180e444202ec9a4df3411d0ae90270258bd6966662a63783fccdb5d1471",
+   "bytes": 7478
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250225.csv.gz",
+   "sha256": "54b8aab8b3e054337a5d48c15981a9c63dd416fb8626dd2a06ff8e340825ca34",
+   "bytes": 7427
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250226.csv.gz",
+   "sha256": "da77ccb316262ab343d26dd35a1134f6b0643e47814542a926e3a82e2dd819d6",
+   "bytes": 7437
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250227.csv.gz",
+   "sha256": "5d89c23199240af541c3105a18ceaca70a260b3043e0822625142cb48ea97b77",
+   "bytes": 2655
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=02/location-5616-20250228.csv.gz",
+   "sha256": "c49479fa8ffe3d2b19789d96980e06c43ce7d6e8c1241de8ec8f05905de0af86",
+   "bytes": 7377
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250301.csv.gz",
+   "sha256": "2d9330bb0e73ee2823662673bd8f5e384353f46cbcbe5137814361d1c5b39f38",
+   "bytes": 7339
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250302.csv.gz",
+   "sha256": "0c0d69c28e94d9d7f0aa0a627cc2c41258aa4a878a290aff31815dc9ddc1c27d",
+   "bytes": 7215
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250303.csv.gz",
+   "sha256": "3ffdee0f2792bb44f63fa68b9c34a1865ba1636a99f60f921cd85c648c62f447",
+   "bytes": 6905
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250304.csv.gz",
+   "sha256": "d4d229c35f4e6283c2c7a7a758e899ef386cdd3891b5f13ad9d3a86d5043721e",
+   "bytes": 5500
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250305.csv.gz",
+   "sha256": "ebc7409bee876ab97fd82ff2e9b7347fcfdd9320cf835556a7c4934b239086e6",
+   "bytes": 7109
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250306.csv.gz",
+   "sha256": "a10b5ac8311a9b2ab8eedc82ead805aadfc26fdee54102f74f98acc3b3d68e32",
+   "bytes": 7390
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250307.csv.gz",
+   "sha256": "0fdef4c00f57b0c60194f4c52145cfdd8bd9f5a68f4ec4b5b6e455178e42dd81",
+   "bytes": 4487
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250310.csv.gz",
+   "sha256": "fb87241b59b5e4861376c9aa5bd4dddbf32baac09da2c21ed1070b8751adfdfc",
+   "bytes": 4013
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250311.csv.gz",
+   "sha256": "27da1bfa38a0ca183b0fcd65e5612f7375750fdac407332d4d71114e9ee54a36",
+   "bytes": 7350
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250312.csv.gz",
+   "sha256": "ba2a790372a79512f5f4c72a43a9cc1c3cb347089ed75d34b790262e81d78da3",
+   "bytes": 7107
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250313.csv.gz",
+   "sha256": "f7bfe32b22df33945f1ddca6d09628fbd0c9074f651e9c809e0e2d752a1d491d",
+   "bytes": 7255
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250314.csv.gz",
+   "sha256": "fa2dab98e58958b315904472ff031ded9c65c689ef8c30df0230465178045c85",
+   "bytes": 7548
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250315.csv.gz",
+   "sha256": "87f6aeab6f5d7cd4533bbd3d947be4cad992e2c9f51d73f6637e3852d049d0f3",
+   "bytes": 7449
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250316.csv.gz",
+   "sha256": "2182741c051b402d0f48d4082d3312b53884f17927179d592ad6450023f32153",
+   "bytes": 7316
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250317.csv.gz",
+   "sha256": "9bdc776ea3ed29f10df5a7cbdc975471682dc7c6cedb1dad50aa3a13a997e708",
+   "bytes": 6886
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250318.csv.gz",
+   "sha256": "9add7950572e49c8ba9853dad843ebe3163d7409dcba9c6056bc3e8e3ec4d0d1",
+   "bytes": 7454
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250319.csv.gz",
+   "sha256": "f61c172c03bac008ec753baccfc7e3c07e4eedb7e836c0933d570e44d73ca816",
+   "bytes": 7554
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250320.csv.gz",
+   "sha256": "c86014dfa4200be8fb2272c856415e5aefc86a34c18724bd2947388b0abf6fd2",
+   "bytes": 7192
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250321.csv.gz",
+   "sha256": "f3a10dcf264608ad852079f44ea5669e87618c59cc7ae525a24a222285fd3f67",
+   "bytes": 7666
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250322.csv.gz",
+   "sha256": "a36b08f259b58a2fda85ba470ca9249bfebb348c9efc043cc454d7803c311b81",
+   "bytes": 7681
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250323.csv.gz",
+   "sha256": "f3d9d9a2177eb75ccf5753f79d785e1b0f86afd47041ae3ea84a2967476d42eb",
+   "bytes": 7329
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250324.csv.gz",
+   "sha256": "1bd60476235cdf44d50409da982f871e35fd8927bb3be6c9b4460f1548d3ec88",
+   "bytes": 7461
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250325.csv.gz",
+   "sha256": "6b5acbb9935f7c3b129a67a83602f0e5fb90716f0fc4cf35e0f4ebee6c8d406a",
+   "bytes": 6233
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250326.csv.gz",
+   "sha256": "b3fed327ebe46c78df70d01cca3918b568397ed0bde11483fbd83accb4aa9373",
+   "bytes": 7036
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250327.csv.gz",
+   "sha256": "ef33dfceb2ea9f1c7b5d2446e5a755099c0836744e83c6ee235a8da4575d4694",
+   "bytes": 6734
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250328.csv.gz",
+   "sha256": "2d2ba7d0a6a631658f7bbf4c8305bf194389cc318a52d34c8a90b64b5ab0cb65",
+   "bytes": 7234
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250329.csv.gz",
+   "sha256": "6ff0b237286d59356b8428fa091e345cc693ab0f8835008425a2d0c3f6deab93",
+   "bytes": 3756
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=03/location-5616-20250330.csv.gz",
+   "sha256": "a2c5a73dc2efcd2611695187be68db5761b0a58af2f1a2646f7208dd488d696d",
+   "bytes": 7085
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=04/location-5616-20250403.csv.gz",
+   "sha256": "2b327c5cc2b76c2257861f1c4d543e63f962865eb39e1b7566ee5b3d46df4bd0",
+   "bytes": 1106
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=04/location-5616-20250404.csv.gz",
+   "sha256": "ebf430a969204fa9d0ba4c470c6015a81d0badef1f696a4a8a26f6f59650781c",
+   "bytes": 4122
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=04/location-5616-20250429.csv.gz",
+   "sha256": "fc760990edef426a38c3d20e7640c9fe04c954a43c9fbd8d47c530d0a6d642bf",
+   "bytes": 2081
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=04/location-5616-20250430.csv.gz",
+   "sha256": "f42f6ab26a87259bd4c92fb81b521e70c02d1ecf9ef078e15d7cfcb96d0b01d8",
+   "bytes": 4066
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250501.csv.gz",
+   "sha256": "41ca7eef66cc569e593a9c4abb5d02c30c8647ff0300a83f2e76486fda0e7776",
+   "bytes": 4062
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250502.csv.gz",
+   "sha256": "6536b6771e6341642f05b243f13fd084ab5450cc6e3a46ffcf204d3a788a6f2a",
+   "bytes": 3577
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250503.csv.gz",
+   "sha256": "be81a7a5b065b6492ac6af3a0f29e47c5fcac57e0165ec5fe601611b9265f076",
+   "bytes": 3591
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250504.csv.gz",
+   "sha256": "5594efba1f20d1c97963032e0cc111cf0212cd43dc82b2194869567248af2f26",
+   "bytes": 3721
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250505.csv.gz",
+   "sha256": "67e1397bac680217a38ab6b54f5c47fcd9e5ea3cddc5f45c99c6ce5076adbb92",
+   "bytes": 3351
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250506.csv.gz",
+   "sha256": "cf67c8cd25796716df624de6a7f4d0ea99253e680f8efc14095836a26ea74184",
+   "bytes": 3630
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250507.csv.gz",
+   "sha256": "8adee09782e8cbc244b5761cfba6d03f0ac81c9756b0aadb28bbb8dc326b220f",
+   "bytes": 3279
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250508.csv.gz",
+   "sha256": "fe9bbc8990b11d5e14223fdadb8b0522a5caea109886f03d11d7db490c9170ee",
+   "bytes": 3267
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250509.csv.gz",
+   "sha256": "80e25137cdb76d8454c7fc46cf8d8cdfdd7a17cc2843b1cd6252fdd38e2fa4ab",
+   "bytes": 3665
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250510.csv.gz",
+   "sha256": "fec1d165a15844f9841d68290a5f9ceed1e0415bccffd3d8570f09a38b2dca70",
+   "bytes": 3809
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250511.csv.gz",
+   "sha256": "07b4a28b63f665bd1b6fc56e6177e462a84b54fae1fbd8f4655d8700ff288c13",
+   "bytes": 3562
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250512.csv.gz",
+   "sha256": "7cac66c32085e8b1a5c4496014e1b9f318b73028a42c0aa01b1ffff417ed4178",
+   "bytes": 3509
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250513.csv.gz",
+   "sha256": "3153c853b9b824aa90790dc9b6c1bbdc18b9d4c8e4295066ff54f8193d2dcc4b",
+   "bytes": 3319
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250514.csv.gz",
+   "sha256": "94e8e1384ccbf0001099913acf567ca86963cc0e23c440d0309f5997eb5f4bdf",
+   "bytes": 3234
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250515.csv.gz",
+   "sha256": "85cd854e9c72bd3a21651505e936d6c08258a294745c0205e4c366bf28a2c1c8",
+   "bytes": 3720
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250516.csv.gz",
+   "sha256": "7f332bb92780c15e9316382c37588f709589255f6af7360cb2d175cd8edbbd1a",
+   "bytes": 3769
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250517.csv.gz",
+   "sha256": "2d90e30195f6be9310095d3caa1e434e72c7f9608c56b5b9208913ecb18ca6b7",
+   "bytes": 3642
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250518.csv.gz",
+   "sha256": "bdfa5c7eacc58c0df79bd3510ab2735357738a391aec3fa00875a36ac97391bf",
+   "bytes": 3661
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250519.csv.gz",
+   "sha256": "c904e1d4c503fdafd1a31c9fe05b0b9d8b747522f46bf9f5b5fc90af0f774505",
+   "bytes": 3271
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250520.csv.gz",
+   "sha256": "2e9341468708045700e81e9029b7799b04d95fddfbad15d5af58d861c4aeb341",
+   "bytes": 3007
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250521.csv.gz",
+   "sha256": "834969bd78cbf4e6827afd761dfb367818c8bc475d53665cf4e829871511c373",
+   "bytes": 2860
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250522.csv.gz",
+   "sha256": "844ff36a4e23661092257e87ac82496e139c07af1d0476048b8760695994623a",
+   "bytes": 3138
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250523.csv.gz",
+   "sha256": "d44d2b721d2c8d42064aada4b93c5238909bd84c3183dee6471b1fb605a004e5",
+   "bytes": 3083
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250524.csv.gz",
+   "sha256": "f0232454b11403a5e4297db6df28562ae965f8de0cdf87637dcf1b4e417561a4",
+   "bytes": 3622
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250526.csv.gz",
+   "sha256": "39156d51a8959370318143a5e04a053982bd0ac7eb9e58cb8dfacb7957b918c5",
+   "bytes": 1064
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250527.csv.gz",
+   "sha256": "e13efcc05370d6a1b571ae5f980fb5c2248237ec1f0439639d289d93010e9c4f",
+   "bytes": 3245
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250528.csv.gz",
+   "sha256": "b3b2a0cadae1e739a272391fe7f5f1ecdffd37743e7cc15dcfa3bef3e949f445",
+   "bytes": 2073
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250529.csv.gz",
+   "sha256": "400f298dcf508af40fade14250f1d0068e286f3c0c2672ad378c55d2a74536e0",
+   "bytes": 3754
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250530.csv.gz",
+   "sha256": "ff38f2231df58ab0babd5105d02699e496794d03ad9d0a4273a54cf99cfa8163",
+   "bytes": 3628
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=05/location-5616-20250531.csv.gz",
+   "sha256": "41d99c0d07404f0ec2c730816ef51fd8b56f6c2cb037eaca1a3662d9a4da1b5c",
+   "bytes": 3743
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250601.csv.gz",
+   "sha256": "fa87fecccb1113a8762fa2930c780607be4fb01cb060bfd3541914de0a836536",
+   "bytes": 3256
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250602.csv.gz",
+   "sha256": "03ec9e5bc8566cb1a01cbe18e41f23d1a062ad2b556a317dd5d2f6a43c99469e",
+   "bytes": 3237
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250603.csv.gz",
+   "sha256": "90b685592718f473e28ef1183cea20e7c63987d6f11ae2a57b9966f09a4a08fd",
+   "bytes": 1347
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250604.csv.gz",
+   "sha256": "9a26eb2ab6e8fa01a11fee8d766447650710f832460180b37c45eadf6bf09687",
+   "bytes": 3361
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250605.csv.gz",
+   "sha256": "f0167f779da6bd4be84f7045b6c83a5ad833470700b5a56a5aa951b6ab7e751a",
+   "bytes": 3342
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250606.csv.gz",
+   "sha256": "c33896ce1a4371a104228b97532348b7b7f9658f5a9bd945d110abcee0ce681d",
+   "bytes": 3550
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250607.csv.gz",
+   "sha256": "24c841c85afbbee1a80b19e9b2f736b6171a2ffbce3330cbb446ddc8d02e7bd9",
+   "bytes": 3484
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250608.csv.gz",
+   "sha256": "6f16eb2f84e6483c1ce9f9241c62cf2d4bc4290a7fc113fad615bd2ac5ce620e",
+   "bytes": 3387
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250609.csv.gz",
+   "sha256": "f1bc618d9969b226dd1de71c4cc79bf6d7064e1a591dc125d2ac4eaa0ddc299b",
+   "bytes": 3755
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250610.csv.gz",
+   "sha256": "c6789695f2e7d537bb8d0874680d54c8e243bb65fa7137d4c32bd0ef8858e8e1",
+   "bytes": 3276
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250611.csv.gz",
+   "sha256": "ab0910b54c872255fa83607b05184a443e95eb46e720fa4a14404e54af8ef7f9",
+   "bytes": 3540
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250612.csv.gz",
+   "sha256": "37a49643b3263f2a7a2929df92a685eadf982d3b4e6f42afc6dcfcc1c4498fa3",
+   "bytes": 3249
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250613.csv.gz",
+   "sha256": "f85b8a054e7f42e2b18543782da53d5496ad3240025d44eac0cb5b664b204950",
+   "bytes": 3271
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250614.csv.gz",
+   "sha256": "e694adddf6b404c016a78b10fe4433a0a6ec2832ffab5e4b7973de022ccffb20",
+   "bytes": 3453
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250615.csv.gz",
+   "sha256": "3114b55d51d8bb2348b70f543364f94a2ae9532a201f3f40248dd162169096ba",
+   "bytes": 3313
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250616.csv.gz",
+   "sha256": "f2b49f84a5f154ce7efcdc812d0dad394f22617bd480c47f23321e853738e029",
+   "bytes": 3411
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250617.csv.gz",
+   "sha256": "390d9dfbe538651b6f7cae6da4267cad32940cc2a19e893df0dc7a3658f601cb",
+   "bytes": 3493
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250618.csv.gz",
+   "sha256": "65ca16c25b8a7027ea7239a2fc71471c094193b88c3fe3d009c6f793b5c0ff7f",
+   "bytes": 3256
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250619.csv.gz",
+   "sha256": "2bc444ddc42095b3d8b560f596fd44e1f971cbacf7a0e29972fd1785fc0380a5",
+   "bytes": 3512
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250620.csv.gz",
+   "sha256": "33fca8e50aa49bacbe0174ee45c59f6ff52c7a33b04a67447f5e16ec6819c041",
+   "bytes": 3382
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250621.csv.gz",
+   "sha256": "015489137ae8441123a6329d856038d64143716edd29682423f395d2d2a743d9",
+   "bytes": 2590
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250622.csv.gz",
+   "sha256": "3cde3e97ac3eb0de64e94680e0c6b41caa1b7f115db5cda0fab87a2e2450b5a1",
+   "bytes": 3107
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250623.csv.gz",
+   "sha256": "2e4f1ddf20aaf432c330882dbc8d1002e9b956fd2e0bddeb784deb6d001df40e",
+   "bytes": 3324
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250624.csv.gz",
+   "sha256": "3e0f4c87066cff8d7b6b1d5b24a0d31d16af911a428bf411eb465436938bb9c0",
+   "bytes": 2984
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250625.csv.gz",
+   "sha256": "5f8ab0385402ed905066734a5beb66faebe70951e67065b7441d4cf8684e5b54",
+   "bytes": 1595
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250626.csv.gz",
+   "sha256": "5f1d98fccaac8b6083ad3f7fba4b490b4c550f110746adc793e2336e6924f242",
+   "bytes": 3302
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250627.csv.gz",
+   "sha256": "dc51a9e4a60078311cb158f7b9fa7157b8a9a8eb4ec123f1fb9b4c5fdc747539",
+   "bytes": 2090
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250629.csv.gz",
+   "sha256": "a6ea43f4c3e5eaef9505210029da9603cf0288a78c841e1daec4f4805f0f938f",
+   "bytes": 1815
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=06/location-5616-20250630.csv.gz",
+   "sha256": "8d9515af75f69087489c0e1d4ff33c73fe7b82e7a92418ca043044db6e727ae4",
+   "bytes": 2337
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250701.csv.gz",
+   "sha256": "312f1fe8e86a5e381fba90324d616e1cff52a8f576ee57975fb1a3566884a1ba",
+   "bytes": 3454
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250702.csv.gz",
+   "sha256": "124c52f8e65a713677ed10c1b5239c4e3998a30c29bd2da2700afce449ec62f4",
+   "bytes": 3034
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250703.csv.gz",
+   "sha256": "8e6bd07320cc68979848b41b698f8bdf564ac814db7ae9813f28d9860f8c16d0",
+   "bytes": 3753
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250704.csv.gz",
+   "sha256": "050c23742d24935943286ee28c0b42e3e3d7b6562036c9a6119e81aee1777f57",
+   "bytes": 3165
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250705.csv.gz",
+   "sha256": "f0cd8a76c259849ae1ec3d591b20c6d957f4494a3c6d43b9c10991e0891e147b",
+   "bytes": 3443
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250706.csv.gz",
+   "sha256": "721ba93885b5864e25dd2ce8609b39f580c34a69799e7c4832fd827bcbfedbb5",
+   "bytes": 3733
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250707.csv.gz",
+   "sha256": "4001a527bb96b8b6ac30302d328b59e379920e1b376f41f55b4c85ca7c93a05c",
+   "bytes": 3760
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250708.csv.gz",
+   "sha256": "db9ec1caced2cf3d1e2d01024f34b9a798d800d0c5f4d0e563123fe6b48fcc0f",
+   "bytes": 3565
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250709.csv.gz",
+   "sha256": "f52186998fe3345d9149409a85f01964fa767f594cbde7cfb6ae873cc28cbc09",
+   "bytes": 3660
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250710.csv.gz",
+   "sha256": "6935d65cc108e92f649772510a088348063ca71b4a9e59cda724bb834b0041da",
+   "bytes": 3664
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250711.csv.gz",
+   "sha256": "97b2c7324b073d579a95fdd7b7e40fdf563185d380194f994319b1569396620e",
+   "bytes": 3716
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250712.csv.gz",
+   "sha256": "3c5d7acc19b5386cb21c9ee378af58b8ad06c769b6c7ce43305ec35c9dd65b4f",
+   "bytes": 3730
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250713.csv.gz",
+   "sha256": "c857efaf08f6271228e238873997448793d6fe56f5a20dd091346aadc97e67e3",
+   "bytes": 3499
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250714.csv.gz",
+   "sha256": "bad69f4356bb542a6a5fd2884e6ad3189d67a5aa6de23a29ce57412f94a9b802",
+   "bytes": 3559
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250715.csv.gz",
+   "sha256": "347eaf77a2ab345c06dd0de1fb1271a6d14d06185bc043987c368b75268c5985",
+   "bytes": 3673
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250716.csv.gz",
+   "sha256": "fabe14b3d46f9773da059a4ca57fe749753a9d6cefa6003ed6bc579e1039fe44",
+   "bytes": 3648
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250717.csv.gz",
+   "sha256": "b2abe6673b06dc38c56659474d6016122623d05e0965bd6327316e3054a00bfc",
+   "bytes": 3639
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250718.csv.gz",
+   "sha256": "1f2370e0387686dd772e2b03344291de89959b27bdd53e49946902497f749e76",
+   "bytes": 3731
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250719.csv.gz",
+   "sha256": "0503c0250ab2cc597fc21015c3b78f569f16bc7f3f801f0ee78b3402c7d72bea",
+   "bytes": 3535
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250720.csv.gz",
+   "sha256": "969159dfe8282c432533cf1c3eae4762622605259146a11ac3d8cd4f11e252fb",
+   "bytes": 3405
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250721.csv.gz",
+   "sha256": "fda18999ce10e91787f5feed87a46d83bb591f8da0526bad65e6051880efc21b",
+   "bytes": 3721
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250722.csv.gz",
+   "sha256": "f4511c35af6e52dace133e7870857b318359baaa701ce178fa582b751dd2ac1f",
+   "bytes": 3877
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250723.csv.gz",
+   "sha256": "f18672e00822866ef7b27be6d63b9d1daeefd0b02faf18764e70b7ae0f8a053a",
+   "bytes": 3590
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250724.csv.gz",
+   "sha256": "808234cdcdc5d2fc544233dde17e8be355f63ee338980a3562ad213f886e3f15",
+   "bytes": 3451
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250725.csv.gz",
+   "sha256": "1e8d43da8fd42c220d0fe12ca4deaa59815d7c6b5ed00075363a25787047385d",
+   "bytes": 3591
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250726.csv.gz",
+   "sha256": "b2567b085516610e5b662ffcb70d84ce8b3400d82353119ced2eb192fd132b7e",
+   "bytes": 3485
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250727.csv.gz",
+   "sha256": "1474195de4589f63ea8bf92e7293ec86ef32353e7b898459a1350cbafd6976bc",
+   "bytes": 3492
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250728.csv.gz",
+   "sha256": "097fa94976995e0615dbab407084e83c01253166ce5f7f352a01281de839b6b0",
+   "bytes": 3391
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250729.csv.gz",
+   "sha256": "689d3193eea52d7ba4381ae15fac2d5f0260c13c7e5487277db16c037f9e2b83",
+   "bytes": 3422
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250730.csv.gz",
+   "sha256": "8fb0ec90fd73ef7a5e252c521b7079b92735e165a7bfb07c11ae6fed226a3d24",
+   "bytes": 3394
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=07/location-5616-20250731.csv.gz",
+   "sha256": "e6396ad195f3aebe4287986fe98d4337f58b537cd1a30fcfd2de889c577171af",
+   "bytes": 3196
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250801.csv.gz",
+   "sha256": "5e20ba62710517ca4ff8f5014df3a4ba82c0fdd80228eb35d77f832f90de1236",
+   "bytes": 2277
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250802.csv.gz",
+   "sha256": "770b8b44d212be7d3e8caea3eb1bfd6ccbf41c2100e34ed6a3b4bec2696ba4e9",
+   "bytes": 3436
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250803.csv.gz",
+   "sha256": "dd1f07753347eacae30e7f89e719003f722a9010c5d1fe7572dde2d3d1dae19b",
+   "bytes": 3512
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250804.csv.gz",
+   "sha256": "16dadfc1f5730fd03ae37c155e18567ead810b8d1e94d2c7d07d8a86dda6ff06",
+   "bytes": 3729
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250805.csv.gz",
+   "sha256": "cbcda2c859dc20a1e4c2f627910dcc53d2e9894b2b373d31c9abab729457bdce",
+   "bytes": 3281
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250806.csv.gz",
+   "sha256": "d1296e25c6fab531f77e4403b267d1e64765edb03c709709f340b689c9385488",
+   "bytes": 3611
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250807.csv.gz",
+   "sha256": "94c0a03e80b1a53420e08875713f1134b72494961b3be765c4ca6a74b08bdb68",
+   "bytes": 3629
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250808.csv.gz",
+   "sha256": "11e386279df01e99ba00440021bd37c52799713497cc70f02abac38cd7e6bff9",
+   "bytes": 3587
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250809.csv.gz",
+   "sha256": "46a47d40c5ed530407fd204847012a1b5056865af7eabdcca69e741b29870fb9",
+   "bytes": 3238
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250810.csv.gz",
+   "sha256": "828e857864cfd1dda73270cb852441ba585afb78690f51879cef5d30c3ba0ca7",
+   "bytes": 3836
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250811.csv.gz",
+   "sha256": "5a09ac2427f66947c19801302a2c958f54dc68dce2cc948bcabe7b3dd8e8f915",
+   "bytes": 3631
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250812.csv.gz",
+   "sha256": "55bf6ddf0f4c655d8482614af26cc5191ed15051599ead38ee050b190dadaf4f",
+   "bytes": 3598
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250813.csv.gz",
+   "sha256": "aead19513af4b968fb01bd18941ebd5f9795bd0a1544a693986baac20b857db5",
+   "bytes": 3489
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250814.csv.gz",
+   "sha256": "657ec98855e2711b4257093b32fb4e3e6c1b7863ad5aed6196a90564bc2f74b8",
+   "bytes": 3492
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250815.csv.gz",
+   "sha256": "0476ed17415f82b215f21b5fc3be284109bdd392c44a4a3d01dd8f0ff9d03d4f",
+   "bytes": 3683
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250816.csv.gz",
+   "sha256": "5727e05a62ccdd4815367dc16d8ada7078dee8b407217c05e2f1ac2172e089cf",
+   "bytes": 3438
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250817.csv.gz",
+   "sha256": "9bdc3752238e24c7ba94d34b7ffe6c80c896eb2f23e4573cceaabab058436fcb",
+   "bytes": 3349
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250818.csv.gz",
+   "sha256": "3fc8837fe6f5fb301394eb0d30bc0dde5a97c0c936a1599b8a1e807c5ef60b0d",
+   "bytes": 3208
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250819.csv.gz",
+   "sha256": "4c1fd61bb2f8f2e99f5ae741e311249cf4cda35426edee9aa5b36ae02cea9e1a",
+   "bytes": 3595
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250820.csv.gz",
+   "sha256": "1aaf6aeb2a2fc4b65fcd89bb8aa8f02dbb5b8999711db04a1106017b7e2d0e0e",
+   "bytes": 3462
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250821.csv.gz",
+   "sha256": "302380666803aa936babe8810690e1d0c17d9bf0b995f07fe0838a8c08998bbe",
+   "bytes": 3414
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250822.csv.gz",
+   "sha256": "8a30a70f72fc00c00c822b64d93ca62b3ef04dd8149716d8a7d4dc760d800878",
+   "bytes": 3092
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250823.csv.gz",
+   "sha256": "0d39a873d16914775026d6152ed52842ca7f09b1ff693f446a847e71d366219a",
+   "bytes": 3641
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250824.csv.gz",
+   "sha256": "ad510a40f7afaa9cb2020066e686501b0c4351c7bdf635454ee36af0c5e7d34d",
+   "bytes": 3536
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250825.csv.gz",
+   "sha256": "1fead9917d50c4127c0a3bf7c94bd0f2b81461c221ef0849aa431b485930f9e3",
+   "bytes": 3424
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250826.csv.gz",
+   "sha256": "9ecffb3db08a96805f9606036fcc4b3cb55ae20f2e719de41f5c6accaa62edd4",
+   "bytes": 3579
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250827.csv.gz",
+   "sha256": "a28dfd55356bf1de202009d68aa05d3ed55fb893ea56a268bbb71085993e0b34",
+   "bytes": 3221
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250828.csv.gz",
+   "sha256": "596df5c6a3dd1d9eeb795272c5a4f4d8e4003768e53a0fc06f627c7d34b370f2",
+   "bytes": 3683
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250829.csv.gz",
+   "sha256": "14d4a43fff4d4cc4f39849deaec16c8f6a473ab3a73345b7e2f18028ae2b4063",
+   "bytes": 3738
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250830.csv.gz",
+   "sha256": "351a6b38ece8de1f253d89d062e0628e278e5c0220a464d7855de017c5e44474",
+   "bytes": 3787
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=08/location-5616-20250831.csv.gz",
+   "sha256": "c2952818ed2ed3018a4bc29600654d74742455a2d6360f81228c0870da0bb9d4",
+   "bytes": 3483
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250901.csv.gz",
+   "sha256": "d2d09af5f767676b17e820faa75afc9b800223530296a1907b0e302ac05b1710",
+   "bytes": 3220
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250902.csv.gz",
+   "sha256": "56e9351c8cc2ecbdcf5fb63d9ee55a42b5d1e42fb12ca4dfdcc6b7dd01d5b7d2",
+   "bytes": 3467
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250903.csv.gz",
+   "sha256": "cb8f56923641c43bd2183aba47e2d55bea21dded3c331378904397976b1f5a7b",
+   "bytes": 3762
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250904.csv.gz",
+   "sha256": "11a563a98fbdd94466348a1b8758262ca0e00bf7ab4ea41947becbabf73e268c",
+   "bytes": 3392
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250905.csv.gz",
+   "sha256": "8fc9c3b2a1ae6d7fc0a543493adde21faeb84bea6a890f0e520627777999ff30",
+   "bytes": 3583
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250906.csv.gz",
+   "sha256": "1c4cbb923eaa9a8aab52889abcf62bb65f6b49975ee883eee426432a9ba27345",
+   "bytes": 3496
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250907.csv.gz",
+   "sha256": "a757b412918e1d0a11ec51dbd0af42ee76f6aebf697ebb451399fe14310347b4",
+   "bytes": 3555
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250908.csv.gz",
+   "sha256": "e74d2d07758d2ae573026bb4c951be5fd3df9f621d863edbb3781b156b587aec",
+   "bytes": 2773
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250909.csv.gz",
+   "sha256": "6cd8692e6782d894e1f772ee765767693c6dd39c7d57cce26cc9e03eb215a82d",
+   "bytes": 3720
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250910.csv.gz",
+   "sha256": "6d0748080917fdb588b598ff6756b66ced301e5a1ecc25be0b52844778390291",
+   "bytes": 3613
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250911.csv.gz",
+   "sha256": "5a421cb66206c215f8d617d60dde158682c43db1accf596c2d75b521cdbb408a",
+   "bytes": 3642
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250912.csv.gz",
+   "sha256": "a6fbf5c69f136b79c5cfd0a413f2576bbfd280edf960c6ba9919d8a4203f7d28",
+   "bytes": 3639
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250913.csv.gz",
+   "sha256": "8bbc9af7464512383d3cceddde092595534c73a41086d0b88c3bbccf6c2deacc",
+   "bytes": 3816
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250914.csv.gz",
+   "sha256": "f8ef14162d89feff7ea4b282c86f4a832de7163c64093bde913ea490e5a82970",
+   "bytes": 3793
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250915.csv.gz",
+   "sha256": "58aa4c7225477fbdecbd76e94adab3aef0db05ed3d24016ff2dbf4a2e9dda20a",
+   "bytes": 3822
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250916.csv.gz",
+   "sha256": "7a62c51cf744f935db3b9083ef7aedbb14677957265f8be5151feb9303947c80",
+   "bytes": 3693
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250917.csv.gz",
+   "sha256": "87ea865b1e8d66f614c5b4897464a4487c86b8072c7f419286fd431c7a0ee390",
+   "bytes": 3666
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250918.csv.gz",
+   "sha256": "2c326c9f1eb50e20bc5af557d780fa7da96cc578409c4b68a143483bb54f2b9b",
+   "bytes": 3033
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250919.csv.gz",
+   "sha256": "0d1bf225f1765891b6167bd8b2ccf6b96045afc33e8a5441dfb8caef628c3909",
+   "bytes": 3587
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250920.csv.gz",
+   "sha256": "454b5eebee4b5828129606751cdbc208167ee25d1eaa7d26c194b6197a34d06c",
+   "bytes": 3711
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250921.csv.gz",
+   "sha256": "2ad5f0ebbe716170c8193d87aa143a63209861163fcd4d9bef63e0a93ef9994c",
+   "bytes": 3572
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250922.csv.gz",
+   "sha256": "ae901b2ff87065b659044ad196ea953b3570611d93814737ad2a0f5c1f0cdb0e",
+   "bytes": 3681
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250923.csv.gz",
+   "sha256": "28d5b52b2557d2911eefd41e194eee06e50a2e028da1ac7458255ecbec6587f1",
+   "bytes": 3693
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250924.csv.gz",
+   "sha256": "789b909319362737774844afa2dc58df452f4aa9da76e4cea9ac9534989609a2",
+   "bytes": 3505
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250925.csv.gz",
+   "sha256": "aee6ac3ef427c353eb40d5f6261d658373673d68d238f0cc4efa44158ab06357",
+   "bytes": 3449
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250926.csv.gz",
+   "sha256": "fc3261ac2aa186c7308b765b2dde6bc706e12dcccf814247c63f3eca221bfaf1",
+   "bytes": 3335
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250927.csv.gz",
+   "sha256": "3df0c49ae387b44d0b52779de0461c4db15e1b5a9b1444789d666f505962884a",
+   "bytes": 3683
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250928.csv.gz",
+   "sha256": "2c141511ab42f6dde597c0057c3a26d6ec5212b908a8ef7446f9f154a88ffa25",
+   "bytes": 3653
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250929.csv.gz",
+   "sha256": "9535a243858bf67882ac176ca956ce180653ae60a0b45fcbc536b8bd9a7eaa69",
+   "bytes": 3597
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=09/location-5616-20250930.csv.gz",
+   "sha256": "0fb89ca3c8884b8f02381658fd5ac39bf276c777b33f4d5e11510e2f635f18e0",
+   "bytes": 3603
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251001.csv.gz",
+   "sha256": "4da66ac5a4757afecb96c1c19c72a131f204d7fe123b6351b6944cee076d4227",
+   "bytes": 3832
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251002.csv.gz",
+   "sha256": "66ea570942d43eff1bca4287ec60d15b8e73d6670a2bf26e4b97d76cce3f9237",
+   "bytes": 3802
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251003.csv.gz",
+   "sha256": "5d55a43b2fffab82e92901c820217c5d73fe88b49e7b1bd968271ee3ffaec226",
+   "bytes": 3678
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251004.csv.gz",
+   "sha256": "8ec269c7790ad8d19a6a646b67c6f0585774c9d744c3ee3efd9f8875c2e83943",
+   "bytes": 3674
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251005.csv.gz",
+   "sha256": "6a450181e51f4dafa1bc05bfdfcd2c095a961d27f2dc3aba54f3d6c4d5564e94",
+   "bytes": 3741
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251006.csv.gz",
+   "sha256": "ad9375cabee2f5dca476e42bf523f845673980b26c75421905a6b89bd117650c",
+   "bytes": 3571
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251007.csv.gz",
+   "sha256": "3e6d8d0685a106d41bf7d63fe14f48f77689827ebe7d053e349351fa34824285",
+   "bytes": 3652
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251008.csv.gz",
+   "sha256": "e841377c255544d687dcddbedb4c0aace50c904a764fb27f6b6a854b9d27c8bd",
+   "bytes": 4286
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251009.csv.gz",
+   "sha256": "5ab6164649d438c6f7f826717f0a3c7347a0c09090fd0cb53946499d979dd4d2",
+   "bytes": 4104
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251010.csv.gz",
+   "sha256": "93c593a497816c3044b35d5130d8847a54f3c7c4311ff1afe57cd9d88baf890d",
+   "bytes": 3768
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251011.csv.gz",
+   "sha256": "794e5b6de20d9a3fa1123423cdcd83da2e151bacc8159df8d9ae2b72f9688259",
+   "bytes": 4209
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251012.csv.gz",
+   "sha256": "d63a54b32e2453f2f4dd5f515393b60044f921a896f0f58ff1b64d25a6bbb788",
+   "bytes": 4360
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251013.csv.gz",
+   "sha256": "e79db87d5cc3a565785e520249c96956f459c71da24d6e79bce94f2f0e5c8352",
+   "bytes": 4379
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251014.csv.gz",
+   "sha256": "66c0f0a6c22c68b5e8e8f897babbd2121a9ac995d841d4b00fe64ad5f0461ddb",
+   "bytes": 4501
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251015.csv.gz",
+   "sha256": "c2c8f07513e939e91080ebbc6d1a1485346c777cf1953ccfba0f769b2ed10969",
+   "bytes": 4009
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251016.csv.gz",
+   "sha256": "9b77ff2bc4c74a651311d7de13cc894453e4c5b6b168a21a6bc2757745a84ece",
+   "bytes": 4520
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251017.csv.gz",
+   "sha256": "590e87c7bd817d0e7f5ad95e7bf39695311161286889f66f03f66eb330db768b",
+   "bytes": 4504
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251018.csv.gz",
+   "sha256": "356db3a9e3fa130817c34163f633697de0d19a15822a9f8fb4e3746e77c0d0fb",
+   "bytes": 4576
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251019.csv.gz",
+   "sha256": "d50da92a4ed556117c75216c9bf9779f1bd3c48af10ac63c83b66a72c907c96b",
+   "bytes": 4332
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251020.csv.gz",
+   "sha256": "0ad5704d3817d79e61016929f9e02e843d2a486546b96a6289622d781d10acca",
+   "bytes": 3146
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251021.csv.gz",
+   "sha256": "7878de785f33065e9b391643be9fd6af8a20893d5adfa1f4fe71290529c79bb7",
+   "bytes": 4258
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251022.csv.gz",
+   "sha256": "01b01143500c98da9d8511561f9bc4f752edb5453b9b72c76ca746883acf80a0",
+   "bytes": 4398
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251023.csv.gz",
+   "sha256": "352cb0485cd23864c5a18614fb15346ae5393328683e5437c353bdef08a9ec82",
+   "bytes": 4324
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251024.csv.gz",
+   "sha256": "3095c0077da9a077d57e73d458d8a26467d0deb55c89ba4f4a10210112f60e3c",
+   "bytes": 4525
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251025.csv.gz",
+   "sha256": "91fa236b3f27cb71c6da416b046f37964fa5bd39307ee520d11cae84db1ea861",
+   "bytes": 4733
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251026.csv.gz",
+   "sha256": "1dae79bb2ee563b3c40c5e059ad40e5dada5ab68a31aa025a1b50259c35b418d",
+   "bytes": 2073
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251027.csv.gz",
+   "sha256": "eaa0147e9276bafa3eba01e5fe59b5af90da033097f558de09ac723f72ea63e4",
+   "bytes": 3775
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251028.csv.gz",
+   "sha256": "e81cd2c198d6ae03962a1b39b504e876d297753bda5e2201ef3f2f0bb4e7a5c2",
+   "bytes": 3289
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251029.csv.gz",
+   "sha256": "8afe13330d843c561eb4a1520eacf42a3f0a5de3a9c5e11c747ec3163b555eb6",
+   "bytes": 4464
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251030.csv.gz",
+   "sha256": "bb6727ea2fbd7191b485b12daea4c9b55c9148f521431b5457e6ab2489823773",
+   "bytes": 4229
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=10/location-5616-20251031.csv.gz",
+   "sha256": "9450f872a8ea2dda9d21bbd258d186e9bd0fbd97dce434c215f9af3054cb16fe",
+   "bytes": 4126
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251101.csv.gz",
+   "sha256": "644bf2a58d77f61594b0c5eb345515caa7dc494ed3a13d5de02626ddcd4a76a7",
+   "bytes": 3993
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251102.csv.gz",
+   "sha256": "aa7fc77dd8d5e46c6efea561b397eb886bf05cb1435d5b84e6a8b8125dfdf57d",
+   "bytes": 4446
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251103.csv.gz",
+   "sha256": "1706232203148a1451a6c2479ef0e76e28a359298860e285d746605453cd417d",
+   "bytes": 2944
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251104.csv.gz",
+   "sha256": "82d1f9b32cfce352332df6e14c22334312f28e762a8ce293952103c8f837ba78",
+   "bytes": 2424
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251105.csv.gz",
+   "sha256": "8ecb527039e93ba51e5c927e4fffb1653f9f6aff8e951a4fa10e20b2a33bed64",
+   "bytes": 4199
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251106.csv.gz",
+   "sha256": "17db7f128dbd3b6547fc9a11271d783cbe6bbd20734f7be56bb5ca2cff23e017",
+   "bytes": 4028
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251107.csv.gz",
+   "sha256": "be29d3fefa91c16217dbab16d0862fcd5b009034db478cb8e0c301d35ff2e839",
+   "bytes": 4348
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251108.csv.gz",
+   "sha256": "accb8fb7e4618f2f16096b152a7ff0d2dd20bc66828a08e4dad4db142a6d5c51",
+   "bytes": 4447
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251109.csv.gz",
+   "sha256": "f0d5a44ee3584a49caa525deda7a62d44caeac095e31e14b4bdcc5d72fceb8a0",
+   "bytes": 4520
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251110.csv.gz",
+   "sha256": "482026c07b60511868b04fb576d83d86eeac3ab3d8b62622d39d4fea7a969ccf",
+   "bytes": 2981
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251111.csv.gz",
+   "sha256": "160e0f6b1691b93336a09463b6288fb9904efec7f3233f58404b7467b2c70dfb",
+   "bytes": 4393
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251112.csv.gz",
+   "sha256": "36a346c670f933151d681dbe2d7981d35c0cd055da3053e4db0b931255ca4cc6",
+   "bytes": 4403
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251113.csv.gz",
+   "sha256": "57e115d1817617101b756057696899ad6bf5e309da8293ca5a8576bb18f7053c",
+   "bytes": 4398
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251114.csv.gz",
+   "sha256": "26f72907fc8371e780efae9d63e76293d48244482aa4847cb38cd10bd7855a51",
+   "bytes": 4223
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251115.csv.gz",
+   "sha256": "ed49fca45b289af88917592ba2b7d132a6f98ecc90592cd7215ba386326e9bde",
+   "bytes": 4313
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251116.csv.gz",
+   "sha256": "31299cc167e6842a6ae298a8550f2e4e81b71a275eb3292abc8d209e55e6128c",
+   "bytes": 4370
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251117.csv.gz",
+   "sha256": "62914416c4338c53508159929008fb1c2b2a389068264aa5e78fcc143febcd4f",
+   "bytes": 4518
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251118.csv.gz",
+   "sha256": "496609a9fc9beb4589db69497beb5edf5738e793c63f6997b2bb7ad8d53ca13f",
+   "bytes": 3361
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251119.csv.gz",
+   "sha256": "3f8cd5bb77d9faf4fb68e401ece1cabcfe30516dd9cef04ba59d129faf34fa32",
+   "bytes": 3934
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251120.csv.gz",
+   "sha256": "283096a29c43902e581c3fb28a2280d6ec50dfbd8ca44f80ec640ab1ad528c4d",
+   "bytes": 4459
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251121.csv.gz",
+   "sha256": "eec1a679ac1f4e467f59fda27c572ad55569a3b3ae05496101765aab66a5e3a4",
+   "bytes": 4718
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251122.csv.gz",
+   "sha256": "3cc146c8a78e327a4564b024c75f09fe1e118eb36289b7518fab3d21c6ee1807",
+   "bytes": 4371
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251123.csv.gz",
+   "sha256": "33c2ac347a5f649e1ceef2af12d60ee64cd793eaca6f4fdd10013b4be33f4a4a",
+   "bytes": 4101
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251124.csv.gz",
+   "sha256": "05e70067d66d4536efc59356784b922714c5b89c46bced362415cabbde0e8b75",
+   "bytes": 4582
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251125.csv.gz",
+   "sha256": "03695bd68c193f923c2a47f63d40c99ad9b110135ff0d825a1a623e3deca698b",
+   "bytes": 4578
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251126.csv.gz",
+   "sha256": "b390271ceab518d58ff359ae3eee89407b2395d8b49c04d5f9ee4e8267cedabe",
+   "bytes": 4163
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251127.csv.gz",
+   "sha256": "96d52e448ba49d3a1028aa7a606c5c206e4e8a04e155dc4ee57cbdbb7acaf47c",
+   "bytes": 4451
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251128.csv.gz",
+   "sha256": "e1c16882c4a2a21e7a7754e297a2412bcd9c6b9e9c2b5fc6849635385235e6ae",
+   "bytes": 4703
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251129.csv.gz",
+   "sha256": "9f2db19c860e59c9bcd504398a58067b3a9e6beaa5e45da5e04c4fd3dade6a90",
+   "bytes": 4540
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=11/location-5616-20251130.csv.gz",
+   "sha256": "41e0ede574d6b9429e2d44167714d731e3cfd2007109c140e1527efaed34c4dc",
+   "bytes": 4296
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251201.csv.gz",
+   "sha256": "660505650385c3dcadba4783ca61fc606766da7757236d54fac531eaffbdbd3c",
+   "bytes": 4129
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251202.csv.gz",
+   "sha256": "135322e6d1b000f9a9e5f514ed37f564cf225e6b5ca54740e57d35bce73b8ab5",
+   "bytes": 4506
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251203.csv.gz",
+   "sha256": "02091d56e1d27c47ca038eccaf8315d1cc0843a9e88625815a5e3fe82abc0a09",
+   "bytes": 4401
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251204.csv.gz",
+   "sha256": "ee4ca03c4f688de8d82fd98bd37204a5870f96a6f514069ad5c534054b3e7f26",
+   "bytes": 3700
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251205.csv.gz",
+   "sha256": "d7b377fa0e92a53066f88e051658a0c63db65a89514380f8b5e0fef44ca8ca83",
+   "bytes": 4439
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251206.csv.gz",
+   "sha256": "0299544ffb9bceb84e6dfe5f64ee2626aa5d3c18b58adf2ba7b7b53a60545610",
+   "bytes": 4611
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251207.csv.gz",
+   "sha256": "af7429583091f726d76eca5f344f0ac4c881e7f4d1bc8954212111eb7d2a32e6",
+   "bytes": 4397
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251208.csv.gz",
+   "sha256": "a5a239f1e7032e006d289f505f0e69ed1b1c48b0178b95aac2dd714f0af81a06",
+   "bytes": 4110
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251209.csv.gz",
+   "sha256": "61d49a8ef0c74b2d8dfab4abcb6338c62c70b4aa0ebff19b2fe31487dc64879f",
+   "bytes": 4288
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251210.csv.gz",
+   "sha256": "c03ed773cbdd80881748d15904870e82038d08123aff675d2c0045e1ae746def",
+   "bytes": 4421
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251211.csv.gz",
+   "sha256": "618e10f48e7b17373ee934fc5c4caa73569331c1ebcbe8cfa9b9306ad047d329",
+   "bytes": 3958
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251212.csv.gz",
+   "sha256": "c389d46fff879e4e72d634a6b690798f398d2f855c7778a38bc7979ced00541a",
+   "bytes": 4340
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251213.csv.gz",
+   "sha256": "4240919a14078ddec6af51e408300efcfd6dcfc0c4ac0cfaf9d6ea06ce27b57f",
+   "bytes": 4376
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251214.csv.gz",
+   "sha256": "5a7b49863114dd2b311157232822761061da50018b620d1f2661c95cd451ea2a",
+   "bytes": 4283
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251215.csv.gz",
+   "sha256": "fa8a01210dce80736751049d0f2150196c453d6117993365f51a485322f8ff11",
+   "bytes": 4185
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251216.csv.gz",
+   "sha256": "665329b04b4ff723d0a79e4093f9771df4379ec4c110092e0b4edb2a82840c47",
+   "bytes": 4013
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251217.csv.gz",
+   "sha256": "a0ac8e9ae8d80a7ff426e776e530b127c4784f687314b6b9e65d597478d6a611",
+   "bytes": 4372
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251218.csv.gz",
+   "sha256": "c4baa3938fc469c56047e9ddeb262722928feeb9c2c17f9ed47c7ebe623cbdb6",
+   "bytes": 4185
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251219.csv.gz",
+   "sha256": "6bb8f61cdf976f10b2465fbb6d5dd7fbbf23ae1e8d97f2047f78076c84411474",
+   "bytes": 4385
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251220.csv.gz",
+   "sha256": "7d3c68d885b510f66e7bf0a2ebd0176017ca24e89037f66e118b4558ef182687",
+   "bytes": 4148
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251221.csv.gz",
+   "sha256": "eb2eee22be35701f7a79bbbf56b885c16ccb8044ea2daf7d90278a0191ebff29",
+   "bytes": 4097
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251222.csv.gz",
+   "sha256": "0bbd58a243c3c88f685d6c657dd9ca11476840ad12568e3a27794c56b401d202",
+   "bytes": 4063
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251223.csv.gz",
+   "sha256": "2d16f438afa7d7e74a6e62d2718e94292ed6c6154359dd0818614cc34e01ae04",
+   "bytes": 4432
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251224.csv.gz",
+   "sha256": "406c00aa6b4888ec1b599d8cc26edb55ecc7cac224b3e884d67f65804205a347",
+   "bytes": 3832
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251225.csv.gz",
+   "sha256": "db32389538e45d4389030b543a498af91b8ca173def7f5be2216a3a71c5a3b07",
+   "bytes": 4071
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251226.csv.gz",
+   "sha256": "d0308d3e1d009e91f1e639ae8981d4e470c1d443ba0d4367b193285765719c3c",
+   "bytes": 4495
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251227.csv.gz",
+   "sha256": "2d1860f2f7a7b8e6197674e56cc92bd10d9a4e058a9dca0743cca08b16179ebc",
+   "bytes": 4063
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251228.csv.gz",
+   "sha256": "037a395e7c48131ccca5b59bec638beb68c6bcee8dd007a0342c305bad61a4c8",
+   "bytes": 4292
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251229.csv.gz",
+   "sha256": "656f85176a369f188fb1ec68f57d8873dae1c9ffcaf7cdc1994bb085d92eda2f",
+   "bytes": 4405
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251230.csv.gz",
+   "sha256": "1ca6a757e1762438a7247534caad7610e0150a9fa9f05fa98b2f9436ded34339",
+   "bytes": 4122
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2025/month=12/location-5616-20251231.csv.gz",
+   "sha256": "3b8fdbcab87e367bc3559ceb0986e23d0c63a1b50f992aea0975815c82e82f79",
+   "bytes": 4502
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260101.csv.gz",
+   "sha256": "989bb1bb57e6397381242e5eefa02a6e1fb20f2179ad9c1486edb6db7e6b593b",
+   "bytes": 4165
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260102.csv.gz",
+   "sha256": "043d565901ac2244376e35cdc9881756cd59490f26df65779d3e729742e493c4",
+   "bytes": 3790
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260103.csv.gz",
+   "sha256": "bf4228a7c6c48b402cc36d55007bd3ad08a2cc57427112e05f18a081c0b9871f",
+   "bytes": 4166
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260104.csv.gz",
+   "sha256": "374c03d878529fe6584ebebca21a8be739408eec53cc002cdab77edfd5f18f50",
+   "bytes": 4236
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260105.csv.gz",
+   "sha256": "9b8fe7c3d083d4670933dda36e22d681ee24378f1908c4723d7b23f3437c2c76",
+   "bytes": 4270
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260106.csv.gz",
+   "sha256": "9c26a53b5209e2dde5ba08bfc0004e4b3d627037226ff76a9eb5a4017fe4521c",
+   "bytes": 4237
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260107.csv.gz",
+   "sha256": "1a6e78b30d90ba2a241b7ef10b47aff0df46ec6bf42fbb353bf703804185763a",
+   "bytes": 3919
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260108.csv.gz",
+   "sha256": "2286d2d017410fd8d6e44b9f3c98c0adc8033b644cd63e653264cd9601ff8ff2",
+   "bytes": 4227
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260109.csv.gz",
+   "sha256": "ff3cdb134d5c055ca095b45a3c4c23c863be3cb17334c38f5b18d0dc5820d73a",
+   "bytes": 4410
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260110.csv.gz",
+   "sha256": "cd90f073ba42b93c7ff92ff40b0a1a580662498307e67beed640264eea6bd07c",
+   "bytes": 3184
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260120.csv.gz",
+   "sha256": "09f75160327349611ace141ca24c5371a9f0763e0df3157f7c8e6fc39d4d4381",
+   "bytes": 902
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260121.csv.gz",
+   "sha256": "601d9c8a71a9b052b099fede227457c19624a667b9f9b189ad8ecb9bf69034d7",
+   "bytes": 4432
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260122.csv.gz",
+   "sha256": "4104def74812ab11cd27b30a529f83ea6bf02f5aca23385b097184c744896621",
+   "bytes": 4279
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260123.csv.gz",
+   "sha256": "dffee5ed698c08c709130bfc394f35c5b13ae93ce2cc2ab22347042558e10649",
+   "bytes": 4222
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260124.csv.gz",
+   "sha256": "961a71cae7e28d1026ca7537ef738e49d421d5d64cd991f3ea28030360bedac7",
+   "bytes": 4137
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260125.csv.gz",
+   "sha256": "86d78b2e9371a7fc6a946d7b002b2584c9f321ac0a0023ee04c1a5f2e82c8e2c",
+   "bytes": 4300
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260126.csv.gz",
+   "sha256": "5d5894e890bb3fa5ada1c115da86647b7f39df10bc3f0afdb4b3d0be741a303a",
+   "bytes": 4506
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260127.csv.gz",
+   "sha256": "e14031eed3d484e0bed18ce288a0db261afccc95641ddf41f4a9b659ea7897c7",
+   "bytes": 4241
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260128.csv.gz",
+   "sha256": "9f3c47ebcff68bbb2243e8db8a582708136fc04e779b54f6a5bcb57fb6090ccc",
+   "bytes": 4284
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260129.csv.gz",
+   "sha256": "ac1e9b0f37204c72f1ea3e11516981bd267695c20010570f0ec89292d7b0290b",
+   "bytes": 4296
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260130.csv.gz",
+   "sha256": "7ba08c3d728e65ed9d1905d6d3aefa1c30c0e131c53e0b38b278c6f362adcb29",
+   "bytes": 4018
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=01/location-5616-20260131.csv.gz",
+   "sha256": "4a912b9c67b49b522400cf75a073cc35c2b740102984685523ca613011fbca0f",
+   "bytes": 4364
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260201.csv.gz",
+   "sha256": "479a848b2f8a61e02e1d0731093811a3870729c6faf0367001bd9646a32e3d4d",
+   "bytes": 4252
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260202.csv.gz",
+   "sha256": "d3f7cf66100e7e7089e600345bfdf744b5e1e1642a23b2fbee57d68a993de79e",
+   "bytes": 4089
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260203.csv.gz",
+   "sha256": "a1c8e51386227a8d227547b49563568a001ad02effdd7047b3afb1359d2b5041",
+   "bytes": 2714
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260204.csv.gz",
+   "sha256": "819c500072cfe47ae6b7d3ef68cc560b25c17d4c66b6bb11b2ed18afa8225bfc",
+   "bytes": 2002
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260205.csv.gz",
+   "sha256": "970d1ffda7eada4c98f25a6015f98d0f22fd4573e03eb8707bc201fced251b24",
+   "bytes": 4029
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260206.csv.gz",
+   "sha256": "66b3d831f7ab6221c0999484e59520550e89d534ee020859ca602aa2c10ca0b0",
+   "bytes": 4291
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260207.csv.gz",
+   "sha256": "232f072d7d225b752f4917e4bb5d6f2bab7de432f85dff3ab9709c50a6094577",
+   "bytes": 4332
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260208.csv.gz",
+   "sha256": "17faad3d4e56e94570ab4965f7545049f4269131de736223c5a7166d66b99159",
+   "bytes": 805
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260209.csv.gz",
+   "sha256": "7a137bd740c05bbdbe95fc541a0e56c018aebe4fb7270659851d97b4034b5431",
+   "bytes": 3810
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260210.csv.gz",
+   "sha256": "f380c20b3607644585e2d376b3db9d6a12354b3c7a396232ed134f3f5eaa18aa",
+   "bytes": 4441
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260211.csv.gz",
+   "sha256": "75eb23504293d090ac4ae432f6001dd196842bf0f72cc548bc38001249936f31",
+   "bytes": 4356
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260212.csv.gz",
+   "sha256": "e15d54a2a2d7068c8a54d764729f204bdc405f3eaa50723e79e802772bc223a9",
+   "bytes": 4192
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260213.csv.gz",
+   "sha256": "a1b08c6b172671c9b6c913e95250bdcebfe57156460b2554dc6442c3f02e4e5b",
+   "bytes": 4161
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260214.csv.gz",
+   "sha256": "019aae6ec0182fc9f657bc44e3f61794e2c1305e57b86a17dd5d7537e8d93a80",
+   "bytes": 4396
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260215.csv.gz",
+   "sha256": "45f918fd56667efdf520e3eea93854e74fd6cce57081f9cd3bca0699ffa53b3e",
+   "bytes": 3340
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260216.csv.gz",
+   "sha256": "e7c3dcbe65c687fe0fbac68264c867ce152a8cca3368c8eaf437c28f1f8e2a51",
+   "bytes": 518
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260217.csv.gz",
+   "sha256": "aef492c8d845a920dde710c726c57cda87889ba17b6a6d294fa4e1e0c64be473",
+   "bytes": 1945
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260218.csv.gz",
+   "sha256": "0babe9204d47b9e8c96f17ef418d023ec69f229d02d9109a39a5a8145404c71f",
+   "bytes": 2868
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260219.csv.gz",
+   "sha256": "05c706c671f2e950290fdc7341fbfc9a5e41d4f2e96fca94c68a4c44f0a5306f",
+   "bytes": 1792
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260220.csv.gz",
+   "sha256": "ecec49f3271a8b47280d753dc86ebb8bd47d1b7500b201c988e8bf9117cc3318",
+   "bytes": 3985
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260221.csv.gz",
+   "sha256": "e8e6bbb1e0b958d53db7e58a19f6268795ccb83f7459e37a99061f10bde1c0d5",
+   "bytes": 4102
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260222.csv.gz",
+   "sha256": "7651e0f18405b836ead7b429b5af011896490f979d6d9666ffc8765400bbf204",
+   "bytes": 4019
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260223.csv.gz",
+   "sha256": "9841ffcc5973eac88fbdfca181098d0d10c9de8ee8d24cdef05c5a2d8515c7e1",
+   "bytes": 4120
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260224.csv.gz",
+   "sha256": "3d046be988dfa9ef11c5e271e0631876bf105e72170c76848b5266deb730cef3",
+   "bytes": 3946
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260225.csv.gz",
+   "sha256": "b0fba60fb771c0ac17c08f260e2e6b9ad47c8ad5e8064a2c1249d237e373eecb",
+   "bytes": 4319
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260226.csv.gz",
+   "sha256": "a7afb16dfe4a27cb700dd1771c80cb0e1f21f5c22168866cd54f438f55a3b1e9",
+   "bytes": 4303
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260227.csv.gz",
+   "sha256": "cd57b94a0211a86a00de6ab2a425bc74634b296337e02247fd3c7eb18399e2f3",
+   "bytes": 4265
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=02/location-5616-20260228.csv.gz",
+   "sha256": "1b60234f3fda4d1a87fab2e456e214437f386d7758d06c9ff107dfbda1794344",
+   "bytes": 4422
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260301.csv.gz",
+   "sha256": "53cb06908902ee53935bdf30368399e04780a328bfa7d16490bbe42fe970027f",
+   "bytes": 4094
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260302.csv.gz",
+   "sha256": "3c1d98efabc97b35b9646621f1d523e16e0e2d81e9f7ffe29014e0c7e2f67934",
+   "bytes": 3160
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260303.csv.gz",
+   "sha256": "d1193d4aed04ec4d9ed9749cd21eb5332b9f44de65e0f9b1be6ed58570acc7c9",
+   "bytes": 3945
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260304.csv.gz",
+   "sha256": "081ef909be3489682edf24f520f63fb98871ef4c9c236d9f2f7d0cf959ea888c",
+   "bytes": 4008
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260305.csv.gz",
+   "sha256": "960f6e39378628ae72000821f6e8d5242258da41f76111cf88e0a235cce96594",
+   "bytes": 3557
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260306.csv.gz",
+   "sha256": "8ffda22e7d2cc34bcda40885c9af8ff90c40c3218386d65b9b8fb8f5193753fc",
+   "bytes": 3879
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260307.csv.gz",
+   "sha256": "9835644791e1ad588802441a4cd6a5f18f2eae87c4cbf9aab3204c763f498cc3",
+   "bytes": 3275
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260308.csv.gz",
+   "sha256": "0a0de8e4f9dd5b498affa339d9b22a72681dc3be67c4a1e5180521b65431f807",
+   "bytes": 4063
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260309.csv.gz",
+   "sha256": "be852c79f1d51ca4a46d0f47b4d541f6eaa520b02969f5e1c1a2afbd2b65ad3f",
+   "bytes": 4274
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260310.csv.gz",
+   "sha256": "a245e16e3911b063fbcdb88292f3b554239a3ee2b446f052f725135ce83c2d36",
+   "bytes": 2199
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260311.csv.gz",
+   "sha256": "45dba7808bd893ef8717c35a8e5cdc89bc5afd6c50f8dd8cf73df08586d5a776",
+   "bytes": 4379
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260312.csv.gz",
+   "sha256": "f86538f2dd363773e97d540ca5f6e66094f160f60127257dd1f735cda4bdfeaa",
+   "bytes": 3962
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260313.csv.gz",
+   "sha256": "67abd9d2918bd1b9dd28d6f833ca1badf8e831080a3630c4f9c744c83d208e8e",
+   "bytes": 3781
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260314.csv.gz",
+   "sha256": "a45431d451e0e53a996cff774a89a0c77809e1376a54516d577031e22f519ca5",
+   "bytes": 4300
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260315.csv.gz",
+   "sha256": "4bbef509ebc39c363ce825698c7404ad44b88e3096b99cfa8347f3ff6961d676",
+   "bytes": 4193
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260316.csv.gz",
+   "sha256": "74c1594b86bbcb0f62e210de18df728f062c69923f26f332207f4964e835cb11",
+   "bytes": 4197
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260317.csv.gz",
+   "sha256": "51d329e30d1acdd8614a0bb210aacf08992c7a3fc13553a3fae5179ecc9be862",
+   "bytes": 4434
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260318.csv.gz",
+   "sha256": "8a5a9a802a1cd06d9c91b60801a5a11111ef69af6ebe3240c953fc65148ab269",
+   "bytes": 4419
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260319.csv.gz",
+   "sha256": "f34f19e85f9752bd015a6877fc628fc3e42349b20ca6dd50c85e2162f05a8faa",
+   "bytes": 4209
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260320.csv.gz",
+   "sha256": "148d5b1945409aeb8677f6877777eccde40eb36e172a460b8c39f1751092e963",
+   "bytes": 4282
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260321.csv.gz",
+   "sha256": "721decb34d1858ecb53a1c3f67244b402ae99539d06af337946adf9352a168fb",
+   "bytes": 4088
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260322.csv.gz",
+   "sha256": "f32b6e700486b507cd27c661555dc366e1615a59c0da0f5b3edd5036151cdd8b",
+   "bytes": 4330
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260323.csv.gz",
+   "sha256": "bc07812957b20e58dc50e0105a283247cb7e92741341f621d68ed058e1c72714",
+   "bytes": 3780
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260324.csv.gz",
+   "sha256": "8f0441e4e456a1132b01243b220dfb9a0b5e138c827de92950246a34d9cd2032",
+   "bytes": 3962
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260325.csv.gz",
+   "sha256": "b6430d966499605874ce06e33e028350c4d77cbdc6d6aa37fae3ad74011680ee",
+   "bytes": 4014
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260326.csv.gz",
+   "sha256": "e1b0afc597060f17dc6bc1bfb2d37442a54aa75985131e4f67c09abf850e71d4",
+   "bytes": 4018
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260327.csv.gz",
+   "sha256": "7d0875ebc35c702bb9efa6d14f2a392f90ecc37a372e44fbea3872400b9ff52c",
+   "bytes": 4212
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260328.csv.gz",
+   "sha256": "29269fb2ac1772c03a2cbdb1e00b1071d3eaaad3c5083e2659364b1cece24f95",
+   "bytes": 4318
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260329.csv.gz",
+   "sha256": "e0416c48aada8eb2caf836ef90fa5590b0d34d0bd2e09e1d8567ef3374528b33",
+   "bytes": 4374
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260330.csv.gz",
+   "sha256": "31d834c47e6bb548d16fe9cd70f401cda87d5c06dd762c5ddbadbaa1779835b3",
+   "bytes": 3897
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=03/location-5616-20260331.csv.gz",
+   "sha256": "2bd41a4dca96117a1ce4a00e4abdb398601026331b4f7eb6ac7c09a24589bae1",
+   "bytes": 4075
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260401.csv.gz",
+   "sha256": "6c118e6fcfcc02aedd518ee68d6d5b35583032285072077869df380f3fff5d16",
+   "bytes": 4139
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260402.csv.gz",
+   "sha256": "262a4f0fac02d7305a63d3600c4955b64f68604a4546518cde8da7ec927eff92",
+   "bytes": 4337
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260403.csv.gz",
+   "sha256": "da059e9501f8b1f7efc2cbeaafb5708b3802549fe71271f94bae6e29b33624fe",
+   "bytes": 4271
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260404.csv.gz",
+   "sha256": "30b83538ee7541c840941af7c74f1f783663c13a0f0897dc957cb3f41a8c84f1",
+   "bytes": 4367
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260405.csv.gz",
+   "sha256": "92df9b581062d33ddb96f7bd8a9b83750737089d8e7d04b74eef858a30b01c65",
+   "bytes": 4186
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260406.csv.gz",
+   "sha256": "2b04bcfbe033e1c3e8a7ce49796fee8884f73190ddfbf12b9bd9af5f5e7f6c89",
+   "bytes": 3989
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260407.csv.gz",
+   "sha256": "0f3ba73fde00c8a0eaca0683b7a74cfe8314303158ca3c6deb153e5e29d481d5",
+   "bytes": 3710
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260408.csv.gz",
+   "sha256": "a082e2279745857cfb6996f24a8cc91a66d9def357815340fbaf517993948ced",
+   "bytes": 4350
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260409.csv.gz",
+   "sha256": "1c72c01c4634007e49fa59cfa545aac5d8b6553e7e777dd71166111e19c6fc24",
+   "bytes": 3492
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260410.csv.gz",
+   "sha256": "9fa0c097b3f466abdaa992fc5ceca6213544d721265f61df792fd991b96cf0ff",
+   "bytes": 4264
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260411.csv.gz",
+   "sha256": "895477f6a2a8f860f25a82477f200bb79f8bfee3752c3b0ca6e8b50c0724cdcc",
+   "bytes": 4143
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260412.csv.gz",
+   "sha256": "4fff55a9f0b147765c5f7a0dd1a606a5c6f9b749cf61fb011f17e4d19d6ea0b4",
+   "bytes": 4311
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260413.csv.gz",
+   "sha256": "95daa851874843bc1780df6bfe62ba9459b358494786ee194a1991a5ceddf6c0",
+   "bytes": 3871
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260414.csv.gz",
+   "sha256": "eef0cac06e63aaeead743e51889564ce49c9343959f1f5a900ff1bcdaafb4a52",
+   "bytes": 3469
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260415.csv.gz",
+   "sha256": "fec05fa04310c7355ee6e46d28ecbd7a160f66064935a7cda57c9a97bd253adc",
+   "bytes": 4330
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260416.csv.gz",
+   "sha256": "5176ace00bae45003d10129876c26276186c70c05d319b5a7575377592c0329b",
+   "bytes": 2350
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260417.csv.gz",
+   "sha256": "2929e1ec92104f713831bcf47e4e66003c5277795f06ead6ac93aa71d3cbfc04",
+   "bytes": 3850
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260418.csv.gz",
+   "sha256": "5e402a31985c9b3a93c51ba0fcb82c2f21142fd666014c669d629cd2dd9c16dc",
+   "bytes": 3507
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260419.csv.gz",
+   "sha256": "6a59e52ecc6f8b0ad587499b566723ff9deb37cb49481b81dd0d088e3aa221d1",
+   "bytes": 4248
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260420.csv.gz",
+   "sha256": "c2568a7186156fab60ee4d7d459f235ca02a3bb10917a5bbe54e9b1836327b19",
+   "bytes": 3637
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260421.csv.gz",
+   "sha256": "cf7437a0543094a166d0f4e9593e7a68be07a2c60a58d59ca02393a4efa54af3",
+   "bytes": 4273
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260422.csv.gz",
+   "sha256": "336f10b84057a5f3e65d7e42438fcd57541afe6e4cf82a9071a0583c0f12e80e",
+   "bytes": 4333
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260423.csv.gz",
+   "sha256": "8c74ca3062ecf63eea76f84408b8e8084caee2334e0ffab34d967207f2179503",
+   "bytes": 4187
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260424.csv.gz",
+   "sha256": "fbfca4576147194b5dc700c17953973f4ad236d6685c0bae0739f271c2e98974",
+   "bytes": 4330
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260425.csv.gz",
+   "sha256": "e22e90d3e345bcc0515e18cfd904dcce1fcfff208fbbc627ba57baf08564c821",
+   "bytes": 4168
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260426.csv.gz",
+   "sha256": "d83d0f419018c25218c2af32328ec10de61bb6ddcba2f2fc74c76afcb4b84977",
+   "bytes": 4201
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260427.csv.gz",
+   "sha256": "b9ae79c69d7a817fbb7969577eface72d2a074416949dd35ef3e061c58b47e5c",
+   "bytes": 4286
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260428.csv.gz",
+   "sha256": "a666f1774da9bf3c99153a7551d245b8b0625f5fa8a9e930cb0db3d1754fff66",
+   "bytes": 4256
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260429.csv.gz",
+   "sha256": "05af7308c54d072ca24f0c87a493b7401875dea717fb2359b233268b6d999abc",
+   "bytes": 4137
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=04/location-5616-20260430.csv.gz",
+   "sha256": "c26719826069857b0ae6985bfa8b8caf318942fc0636bfbb1002820710bbbe77",
+   "bytes": 4294
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260501.csv.gz",
+   "sha256": "af9f8901cc25b6c9c492595793bdd0780d4f725f06d13e0e504a8c75733d05c4",
+   "bytes": 4084
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260502.csv.gz",
+   "sha256": "1f56b7100878abe574347369433c33567ae5adb6edf29bd6f81ec81e37aa0c19",
+   "bytes": 2857
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260503.csv.gz",
+   "sha256": "8c44efb5deeb09a5dacc389eeba73bd3cdcee41222eb8d809a92dbdc9756b78f",
+   "bytes": 4226
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260504.csv.gz",
+   "sha256": "8f8d3e59cc6380d5e1a0df799c4b72840ad219b738cd3a06edb7e8a1bcd14b8f",
+   "bytes": 4304
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260505.csv.gz",
+   "sha256": "e1efe4715eaf33b087d6786342bca10ba93cc69f1e095d44779cec3a4d07ced1",
+   "bytes": 3108
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260506.csv.gz",
+   "sha256": "fc897e80cedaa45d7f83d1f266a7eec658c8be72acd25c50fc9b8ece88e18e14",
+   "bytes": 1730
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260507.csv.gz",
+   "sha256": "3ef6217ebb14b8a47ea10eb52bfa2df6ff91dd6744eae65a89f62894e6633740",
+   "bytes": 2907
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260508.csv.gz",
+   "sha256": "bd9d3f5a01650b3002c46197ee893a954bb3409d5f6691c5e5e6894bb086a833",
+   "bytes": 4084
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260509.csv.gz",
+   "sha256": "f1cab513a3a083a3cfb6f426650b976dcd933fe1420fe15446370ee6165dfcca",
+   "bytes": 4141
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260510.csv.gz",
+   "sha256": "5305ef64a85449306ea147b0c58a255ffcae480ff9b8b4f2299a3d15da9df0e3",
+   "bytes": 4057
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260511.csv.gz",
+   "sha256": "89b9267ede5b87ee5e9b72b9f667b4474b1ece549224ef3a3a2f92fc60293d94",
+   "bytes": 4243
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260512.csv.gz",
+   "sha256": "9bbe7d10a8174ac02b54cf9c85792b5362f05126b5796f90e218bfa7d3f027aa",
+   "bytes": 3632
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260513.csv.gz",
+   "sha256": "b669f42e535c4464b255348feab4a6b44459b5f9bbd831f6217dd2e217371f6f",
+   "bytes": 3828
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260514.csv.gz",
+   "sha256": "e661d681ee773663d5a600fdf080a31a03983796d0407f21bc6ea90f17ea4356",
+   "bytes": 4133
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260515.csv.gz",
+   "sha256": "92237a4b8d09a13baac3d4ebea80637859a25a828da0b5df84925c0bd40f7a83",
+   "bytes": 4356
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260516.csv.gz",
+   "sha256": "ea699449a7b8bf821f73e6d4c98a644b9e2fb8df739f61cb255290c359e396f1",
+   "bytes": 3933
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260517.csv.gz",
+   "sha256": "6f5520bb12ed6c91dd101b0fd9a5d8b57ec669c548063955a2414233d7916ff8",
+   "bytes": 4209
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260518.csv.gz",
+   "sha256": "c2caf46958b682a7f87246067ecb8ecfa214e270a3bb6c3c8ff3ff3661d29ca0",
+   "bytes": 4457
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260522.csv.gz",
+   "sha256": "b54be9ea68e0311253e0ade399b203109ab604789337ef9523ccc6a2c83ae6bb",
+   "bytes": 4098
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260523.csv.gz",
+   "sha256": "86b3090dc1601b4226a1a1a7007b84343e87d8e4fe24a402308bd2b7a573e1cb",
+   "bytes": 4260
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260524.csv.gz",
+   "sha256": "4925dad00a7be091ee9829058dfb835d2883a9cc900cc01da476126c776acde6",
+   "bytes": 4187
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260526.csv.gz",
+   "sha256": "21a3665838ea9e48b5f03c4b43bd13a484e0da14de210adc9ab14b2e2c93256a",
+   "bytes": 4003
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260527.csv.gz",
+   "sha256": "dc1732f40875a83333d20b8b3e30e875b6225956d45bece5a58ec47e26c18f73",
+   "bytes": 3732
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260529.csv.gz",
+   "sha256": "c998c14089f62e4196d0c48d3ab218ac76f2cb09c197c16fb9637428d1d25fab",
+   "bytes": 4007
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260530.csv.gz",
+   "sha256": "cc2b834a71c588b948e378abd91a427f5d78484d022b49f08df0e7e7cf766767",
+   "bytes": 4300
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=05/location-5616-20260531.csv.gz",
+   "sha256": "6318f37fe6628956d14c08221a713a563a39cc22b04681909dcf3dc4f9a33c7c",
+   "bytes": 4211
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260602.csv.gz",
+   "sha256": "ecda09f6d376c3aab88cf73aebf0894d1406a3873eea388a7a7da3ac0a6bd529",
+   "bytes": 3957
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260603.csv.gz",
+   "sha256": "b795e2ecda8c6c0099a4145eadc53e2afa405490993332de981e137753f15f95",
+   "bytes": 4075
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260604.csv.gz",
+   "sha256": "09090ccc8239444e7e7dc13e886765e42dbc5e3f0c98b81bdef1a6c9f75795d4",
+   "bytes": 4298
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260605.csv.gz",
+   "sha256": "dce1133ea8d97c91ce4b666acd29f774c203bcfc152e31fda6316891155e9a82",
+   "bytes": 4307
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260607.csv.gz",
+   "sha256": "ae5887459cd3a3a3c42b5f99b664f0420b5d4007a16df5384e8f62bf75e6a9ca",
+   "bytes": 3846
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260608.csv.gz",
+   "sha256": "a9cfc66ec0699c1b5c02103b15710199fe48c37d8e716bfd4c305548659a3a61",
+   "bytes": 3968
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260610.csv.gz",
+   "sha256": "3baf2872267b5d8cec2be528d45455ed7386ae74b412eda7b03a0720aba6c30e",
+   "bytes": 3564
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260611.csv.gz",
+   "sha256": "fe7974d8523bf62e8b2d8513b7715d968ba6bd9ccbe075b8407b7d8ecc3f944e",
+   "bytes": 3947
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260612.csv.gz",
+   "sha256": "92f3c1f1be9198d529a47c5384a6e380e17c5e638abc36867d0771ee8ac8afa5",
+   "bytes": 4198
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260615.csv.gz",
+   "sha256": "0c55e7f918863b126ee99c9118cf6ed231e895ec8cbed4de54de5f33446f1c16",
+   "bytes": 3314
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260616.csv.gz",
+   "sha256": "2e2887565801994d4bbb6f94da25893c296b1c7e2b96ada903b53c3d34e645d0",
+   "bytes": 3693
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260617.csv.gz",
+   "sha256": "d6f721a29633468bbb832002f343b3e93929ea59056e60fe40fd180d74a7448d",
+   "bytes": 4141
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260618.csv.gz",
+   "sha256": "d0fb1bb6c90b980defd5504babd3067e0c418377154f5a20df89ff5aacc09108",
+   "bytes": 3899
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260619.csv.gz",
+   "sha256": "4a09a2c985c2ff3dee89b6b9d270a35d443500a20e4fd4d306e61dd81c3dda52",
+   "bytes": 3761
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260621.csv.gz",
+   "sha256": "aa60e981587405055bd7122cf3d011f5965d9996c3ef8743f6fb7a0a034d5a62",
+   "bytes": 4257
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260622.csv.gz",
+   "sha256": "ef5ee67f0ace8c09c97168e16c6cdab970575a48c133b6c080a563308e12c787",
+   "bytes": 4101
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260623.csv.gz",
+   "sha256": "54ed7e0f64a0f005b17a1f2f04b8f01f9c84a677e55b496352be3b9d6371acd7",
+   "bytes": 1970
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260627.csv.gz",
+   "sha256": "5afd8ee5f77172556346c5067b84e85fc6d8cb5fed36032442cdb83039ae3bde",
+   "bytes": 4248
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260628.csv.gz",
+   "sha256": "7a0f38f5c93a59ac43f9fd07ba06e5dda022360c2acf9a32852500586d12b2ca",
+   "bytes": 4268
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260629.csv.gz",
+   "sha256": "7ddd4a00653f74b89f684eda44e98144a8efd8159403f4b9a4474d8d14ea4a08",
+   "bytes": 4353
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=06/location-5616-20260630.csv.gz",
+   "sha256": "4ac6bc2ccf3cf0913e0c735ea736d5cd1229a77b2bb560ddbbb197f9adcf2f9b",
+   "bytes": 4259
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260701.csv.gz",
+   "sha256": "040d994e084a8fcb7040547215834e7cb362b446b4c087d68c81bd05b34e4ec4",
+   "bytes": 3683
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260702.csv.gz",
+   "sha256": "1d41efb31c221701fe66745acedd10b3047e93793cec7033219a9a1c5e1140b5",
+   "bytes": 4280
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260703.csv.gz",
+   "sha256": "c30453fcfe836f6bc2ded80589d05ae6eab1b299a55bc36d249c47a38613e7c5",
+   "bytes": 4225
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260704.csv.gz",
+   "sha256": "6f8b0cccf2ebb59100e514831b712d5c51afb8b550cf71234741e7fe2176b006",
+   "bytes": 4122
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260705.csv.gz",
+   "sha256": "6f56b3e8c147b9d9c1a0f9e583bcfa53dcb8e4d7cd723e4271953734d3346132",
+   "bytes": 4256
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260706.csv.gz",
+   "sha256": "1ea906e487c79034809ee79442b0010f4de01f8dca79f85e22ed909633da37e9",
+   "bytes": 3836
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260707.csv.gz",
+   "sha256": "eb6ff41cd7e9b1b5b8f1e6ac21773c8912bc37ad1326dbabdaf44e8321ada770",
+   "bytes": 3941
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260708.csv.gz",
+   "sha256": "221b695961baa457856685d84e580724285da02f641d205913441d2ad80db612",
+   "bytes": 3924
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260709.csv.gz",
+   "sha256": "599be1deb7003351cc2fed4bf4612a57abd631bf4acc53e2f0c97f859ae641ad",
+   "bytes": 3464
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260710.csv.gz",
+   "sha256": "fc005335e141ad9f18fdb20629d40c44aea7d63c496b126eae942ee361ba3f75",
+   "bytes": 4191
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260711.csv.gz",
+   "sha256": "2cc2e921ef74492e7b69f08a0868e3bc2c4300088accacb13917299844a8ba2c",
+   "bytes": 4315
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260712.csv.gz",
+   "sha256": "16fc125ccd27f183f98ad711009f65e4a1babb444e08f9db6fd1c1510e73d9a2",
+   "bytes": 4393
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260713.csv.gz",
+   "sha256": "7b8a6425c366ed26dd5d14de940599c5e41e1955672be22e4548ccaab0f3d224",
+   "bytes": 4382
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260714.csv.gz",
+   "sha256": "1bd9c2fd132cd39521765e5451b09b8e8638061381f0e36183bc1d45068c3ade",
+   "bytes": 4372
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260715.csv.gz",
+   "sha256": "16dce4fec1d3899f0c734c2831d665d9ab2f75926e358c687aaa7bd077b71ded",
+   "bytes": 4343
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260716.csv.gz",
+   "sha256": "798f7285006335fb6864af657fbdf7ff5b37f672f218767aa3f01faf1fc19cdd",
+   "bytes": 4287
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260717.csv.gz",
+   "sha256": "5cc4a01e2042700757c50facb56b75c1d51c829102bf97d3d0ca5daf22dd553c",
+   "bytes": 4210
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260718.csv.gz",
+   "sha256": "5ec58f127179e1c655a16285f97c761cb5aa37a907627f2290d17cefa1d2b1f0",
+   "bytes": 4379
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260719.csv.gz",
+   "sha256": "36ae0f146cd2c318a3296663a60af85ef502d960616ecf5eec5c12f370558c90",
+   "bytes": 4295
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260720.csv.gz",
+   "sha256": "b30ddd6d9bd657952cfe5b21eb33e78e0fa735ace2d8e6f47bd1659ed05ca157",
+   "bytes": 4233
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260721.csv.gz",
+   "sha256": "970074bd4f350ae99a3c50c5727888218cde54a3ddf8380e23daf4938e91a80c",
+   "bytes": 3994
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260722.csv.gz",
+   "sha256": "5a8159b595ebcd358e9ac2930c2ee2ca65a3539fcba97bb42c9f42db32429341",
+   "bytes": 3853
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260723.csv.gz",
+   "sha256": "7622db920d828c2cb98571c20ca2bb719a472fcf3d79fb5e30f1cfd93a293e11",
+   "bytes": 3644
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260724.csv.gz",
+   "sha256": "ef87028e471b7aea87a7ab7d157fb7cfe35fc4f03b4cd6be6d5259a1828ec465",
+   "bytes": 2931
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260725.csv.gz",
+   "sha256": "f0243b32b5ae83084044a7321da6678c29c410291aa6671ba4e3a8768df71ac0",
+   "bytes": 4115
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260726.csv.gz",
+   "sha256": "26895998c9ac3e766e825b191654abd40f62ea47186b6efaf645b972a582fd2b",
+   "bytes": 4136
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260727.csv.gz",
+   "sha256": "4bde22cede14e375930458fcde3a3587be138fe026b2a3fdfeb1ef3f130f2e2c",
+   "bytes": 4118
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260728.csv.gz",
+   "sha256": "52798a812fb224f3db98b8401c736daefba95371818f7fe094d9dec3a192763a",
+   "bytes": 3904
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260729.csv.gz",
+   "sha256": "3276f8a73001c9a34b52188057b8c88d1867b3f0f43951d9f8937eefcd4ff4c7",
+   "bytes": 4320
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260730.csv.gz",
+   "sha256": "b5b88eb1a5ea00e6fe7e24cc11cd450e6561f62aec9cd382a9348643ba2ec451",
+   "bytes": 3966
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=07/location-5616-20260731.csv.gz",
+   "sha256": "18e26f1e7ee52773aa530f4b155488a459144f217ff986e751bb0beae457618e",
+   "bytes": 3917
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260801.csv.gz",
+   "sha256": "becf8c8957db207fac1a29e83cb9e77a5077185b56dfaa2d9e8c86a1269a2bf2",
+   "bytes": 4244
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260802.csv.gz",
+   "sha256": "1c9230b85e33b74ee9fbd7fb20853772202e545da2d69cc3a9b9a3294a70377f",
+   "bytes": 4264
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260803.csv.gz",
+   "sha256": "6b087bd8ee548fecdf623772c5cc4d3a19e6d5009c110850ebe9492c04469ede",
+   "bytes": 4031
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260804.csv.gz",
+   "sha256": "e9339db67cb8b3bf43ca44919cbd12795b0285c645ef2569d2cef852f1413228",
+   "bytes": 3557
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260805.csv.gz",
+   "sha256": "c70177ce02d899de1c145c62a575186b6506fbbd07065eaf6c6b1d0716646b7d",
+   "bytes": 3505
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260806.csv.gz",
+   "sha256": "e399449985891944035508a7323352aae0f088f91f732e59823595b0264b9429",
+   "bytes": 3593
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260807.csv.gz",
+   "sha256": "77aaf4a9f92fe1d59760d0bb3a251133775ad76216b21e14a08c261b9850f4ee",
+   "bytes": 3328
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260808.csv.gz",
+   "sha256": "9152ea578029f6d0ebe4ecaca214a447256ecd3960775c92b3074de9222eeccd",
+   "bytes": 3892
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260809.csv.gz",
+   "sha256": "2a8ffa579cb17d809e79ca469d4aa60c1f7a2e21ef6abf428423870040632272",
+   "bytes": 3639
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260810.csv.gz",
+   "sha256": "93a8603febf9c6420e7fadc4f3744b1357b7c0b2a50cd33e3b019441f0565f16",
+   "bytes": 4143
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260811.csv.gz",
+   "sha256": "25539c5b97251ca42e0ebba08da2dbe9ddb3a42388e5cf509ba094c979bd4b7b",
+   "bytes": 3827
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260812.csv.gz",
+   "sha256": "9f2d369fc46ff09fb71702d8bf24b088eb8b0276e2ae961b379aba859e30b1f0",
+   "bytes": 4076
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260813.csv.gz",
+   "sha256": "ce4665b6d728859cdf90028996b6079c5394e3e37c736b480c6148ec76d73264",
+   "bytes": 3368
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260814.csv.gz",
+   "sha256": "90cf7dd79bd9fff33d3dbccd192a1d42b683eecef78bf6074789431e2741cd38",
+   "bytes": 4001
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260815.csv.gz",
+   "sha256": "bcafbbcc269cd0a252e0986ba53816628184cabd5a983d5b092c2a751d790cc9",
+   "bytes": 4073
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260816.csv.gz",
+   "sha256": "7c1c3faf29b9d5b0580f844f44de724a59461600575cb844eeb38aeaacab1eeb",
+   "bytes": 3625
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260817.csv.gz",
+   "sha256": "24b52fab5a7f98c9195948017ff5c9a342c554fb0918de2f344f00b6ceab0f9f",
+   "bytes": 3609
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260818.csv.gz",
+   "sha256": "3c97ffb9a651936b3b067d98326ec2e78c277adad4356da3db2b9db3a81125c8",
+   "bytes": 3761
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260819.csv.gz",
+   "sha256": "491ce273d481b4208388a89d3f8c474379fb9a3ec66bf589059eef3124933f45",
+   "bytes": 4514
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260820.csv.gz",
+   "sha256": "0be54c8a10ef23fbc1b934328b0090cc7497edf2a2ff2ca5c29054666de69607",
+   "bytes": 4493
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260821.csv.gz",
+   "sha256": "b18a82910fe76cd567e4925629cb559b6d476267fc3313d09b730fde9a7c0260",
+   "bytes": 3752
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260822.csv.gz",
+   "sha256": "4155e4bbe24185a361c06b8d2cd377637b36d291186eb5eaf6705fdff0db79df",
+   "bytes": 4087
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260823.csv.gz",
+   "sha256": "d5c3587bde4df8bcb2dbd5c95c6db558a149c884547f7d2b4959470380dc4de7",
+   "bytes": 3475
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260824.csv.gz",
+   "sha256": "fe29ae1604bdd936860a2ca411e90c3267cc602809e1c614bf3f069a5768f5b5",
+   "bytes": 3773
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260825.csv.gz",
+   "sha256": "eaa336fa97e3db0e5067f45b3e1b239db9c26e3fdf39a4f8b3a054fedcf89805",
+   "bytes": 4621
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260826.csv.gz",
+   "sha256": "ff1df3526893a9750c03aec566647c395efb0b95ca6ba9d2a7d4b41ba6b98ec1",
+   "bytes": 4825
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260827.csv.gz",
+   "sha256": "152caefba20852404fb0ec9bd8c22ce5b692bd1077b830392553cd68cce78803",
+   "bytes": 3004
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260828.csv.gz",
+   "sha256": "7bbcdbcb96842391f01d5471d9b27da1935944692b13e0260f6b0965baa2c7a0",
+   "bytes": 282
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260829.csv.gz",
+   "sha256": "14d1bfae8a570e5dc2a6d884fff613e992edb747ef6bf45626091d52a149e3b1",
+   "bytes": 1625
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260830.csv.gz",
+   "sha256": "3ee74fb0f3b1a38877f401c36bf90e1e332a6b7e3f4cb541a29b6c60fa4af1a6",
+   "bytes": 3467
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=08/location-5616-20260831.csv.gz",
+   "sha256": "dce4d3d27e4762ba8613e8d46598718108caa4b326d828507133c67d8925444f",
+   "bytes": 4376
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260901.csv.gz",
+   "sha256": "02b498ddfc930a327dbcdf23300c28608db5e10f19db61f0f8cde50037a78533",
+   "bytes": 4643
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260902.csv.gz",
+   "sha256": "50c07c58be29bae30e85a8c5f765487ff0d82a6ed05ee3f75528fb2a0975cefe",
+   "bytes": 4227
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260903.csv.gz",
+   "sha256": "b80aeecd8a54ef3897f2060148837ffbb7e851b9c12ab4fdf6918063ac808a64",
+   "bytes": 3716
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260904.csv.gz",
+   "sha256": "fbfe04a0b036ea7d670b7be0658a69d6d0f98ef122e254a8fed352e8878e7aa0",
+   "bytes": 4566
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260905.csv.gz",
+   "sha256": "ffc3029d23cab8c2ff2f10aa5e00cd27781a0aab87c0666f1c3565c15a3cbe1b",
+   "bytes": 4311
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260906.csv.gz",
+   "sha256": "650b709bc28dcbd2b6ad24df63526a1308080eb095e87e731279423decccc5a0",
+   "bytes": 4507
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260907.csv.gz",
+   "sha256": "507707a62fe73be8fec5747b28b9b69695fff513d21114d44b2f7b1d50244571",
+   "bytes": 4681
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260908.csv.gz",
+   "sha256": "1c2b0db1bc308aab8d6658fa75feac6658f1c321f6ed8dcce9730b7e9934b29f",
+   "bytes": 4040
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260909.csv.gz",
+   "sha256": "c6dce6288950f23eb95d544bf9f67d53b24604fd1230eddbb5abcec68d4d5dc3",
+   "bytes": 4412
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260910.csv.gz",
+   "sha256": "adb2d378114d06dbc8d24c93dcfaa89092a966759b35abc7136a7cdc98bf4860",
+   "bytes": 4164
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260911.csv.gz",
+   "sha256": "337643da6cb26d988843f1a5e42b0987f86839b0f06e768e3525f29507c735ae",
+   "bytes": 4532
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260912.csv.gz",
+   "sha256": "d06cb12bcc08df282f9936da30d210588b51c1a21347892575ec55a6b283928f",
+   "bytes": 4455
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260913.csv.gz",
+   "sha256": "e97fc50f0f88e3e328fec73de39a98b9d26c105a3d735633d9f4266d13422268",
+   "bytes": 4475
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260914.csv.gz",
+   "sha256": "8f4257f9766710abebefa4a6ad70fd415f2993aa676ca4ef8ba1b6784dd11962",
+   "bytes": 4357
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260915.csv.gz",
+   "sha256": "f4f300aebb4404da3bdff5870beadcf3a9b1814e31a082fa5867a8ce6cc7642a",
+   "bytes": 4412
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260916.csv.gz",
+   "sha256": "50ecca51ced5416975883c3e81f619e978711a9b1795b5b8431036229489a5ea",
+   "bytes": 4229
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260917.csv.gz",
+   "sha256": "843c4dcf5d9a09e4004113ce4ee1eea4a3c0c85326e1b51ae2b484cd3614842c",
+   "bytes": 3792
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260918.csv.gz",
+   "sha256": "da87f39f468acb635aa34cd2d9552985e3f07cccaef2f0894520800b06326c16",
+   "bytes": 4399
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260919.csv.gz",
+   "sha256": "f65b126c4cdf40b2fac043b75d0138ac80ed5df52eb4d42647ae33d847151c87",
+   "bytes": 4354
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260920.csv.gz",
+   "sha256": "8b1d800135f8fb739178b044654d305fad69d9a40bd7b031fa31c08bb65cd42d",
+   "bytes": 4401
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260921.csv.gz",
+   "sha256": "d8c77f6bc13cdbe775fdd697fa1ed6f33de35ef44ec3391bda375fe1194778f4",
+   "bytes": 3808
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260922.csv.gz",
+   "sha256": "5f3272013927eceeb88ef5ffe213ceafa8f71f9b57d0c2e69d67c2822571a6cb",
+   "bytes": 4396
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260923.csv.gz",
+   "sha256": "884f8b2aaa80fff19eb2aedfa16cb6fc30206a565a5ad1bc8868103dc01e9c28",
+   "bytes": 3462
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260924.csv.gz",
+   "sha256": "57ff75ac583001b02a194ef21b94019faa228d7f27eddc5dd1e8c1d852e01666",
+   "bytes": 2959
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260925.csv.gz",
+   "sha256": "61eded1899d6ae157e98cafd9c041345ef3026df05c19cf43bc4030555736397",
+   "bytes": 4110
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260926.csv.gz",
+   "sha256": "dc24867e01d0d94c8426c6beee8ce70ce799705dbc2faf31fafa7c62114bf9eb",
+   "bytes": 4081
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260927.csv.gz",
+   "sha256": "085ef9afcb48eedb7e27b1b8a3cff168b1d676f3056aa35533f313b74e7ddde8",
+   "bytes": 4082
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260928.csv.gz",
+   "sha256": "6c26f8ea81d27d572dd77682073ff9ee9cea7ff38e66e9db46c81f09d6e3725a",
+   "bytes": 4150
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260929.csv.gz",
+   "sha256": "a9f660d84e64dd61c436f50f7d405bf8a2be90f5cc913da07056b4ef6c100f8d",
+   "bytes": 3700
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=09/location-5616-20260930.csv.gz",
+   "sha256": "1b8dea4d590fc9ae48208ec2112f8ae8074da318a39b89eee467d9a55eef8c8f",
+   "bytes": 4653
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261001.csv.gz",
+   "sha256": "8d57749ece7309c054f8f460d8436a344874eb8bff397d28186fdc10519c2b96",
+   "bytes": 4651
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261002.csv.gz",
+   "sha256": "ea655a8c799555bd0e088c6b72f8781d20469947c23d59c15337d9ee49f96229",
+   "bytes": 2961
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261003.csv.gz",
+   "sha256": "faadd8f6b2501fd73d7331c74b3735bedca7850e64716e6a6be795d86e7262b7",
+   "bytes": 4647
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261004.csv.gz",
+   "sha256": "ce79eb6557a48eb8b0738182392abc034c943b2a5ca1eab49b1bcd513d3e9bdb",
+   "bytes": 3689
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261005.csv.gz",
+   "sha256": "6c62b446152f528f0603b014828091c7893896b7d7244d513f4e4cd03be6ff33",
+   "bytes": 4017
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261006.csv.gz",
+   "sha256": "010cac233d42afe5759e860edcbba09d64514161020b1d299fc28207fa8d5e4a",
+   "bytes": 4735
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261007.csv.gz",
+   "sha256": "7d8f29ce66c81bfe968f4c5ad606417630dc678a8ddf22b8d1eb21dba48e533c",
+   "bytes": 3401
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261008.csv.gz",
+   "sha256": "ba642ac5bdc506de459ace38825559845df58b90b5a2e0910ee195821b8ba875",
+   "bytes": 4616
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261009.csv.gz",
+   "sha256": "ae82c67d78ba2288fd6a4f3df1a2714ea5ce630dd6ba6837e17a686bab6adb8f",
+   "bytes": 4587
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261010.csv.gz",
+   "sha256": "201f038412887c4d1ed8f28801ba3bdbaec05723d2eb259c40510d4f5335c383",
+   "bytes": 4153
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261011.csv.gz",
+   "sha256": "b8d8f69f549f8c928f7366d10bf116738c5a1b1791ded7530cfdff469ccf1a78",
+   "bytes": 4291
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261012.csv.gz",
+   "sha256": "34df73198fc52e9c78036cd9b2626f04315e4715c356309eecabadcb59ee51be",
+   "bytes": 4424
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261013.csv.gz",
+   "sha256": "b86c5a94efaddeca619d9ffab4d516c822348f1ca15527f5e44251733cda4929",
+   "bytes": 4862
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261014.csv.gz",
+   "sha256": "efd99347131e6c07230edefc2d8bdeed71f48db852602f7975f92ddaa4fd6418",
+   "bytes": 4695
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261015.csv.gz",
+   "sha256": "a8a14e9b2b3f11c35cdb62cd6729b0a3924ffed3b0e9e6b8e2caf2aa25ac15ea",
+   "bytes": 4503
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261016.csv.gz",
+   "sha256": "00c23f2f3830d1ec6bc56bb5cab655b2b9f18ecc1e2e4b2ed50ea472f26bb9b2",
+   "bytes": 4578
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261017.csv.gz",
+   "sha256": "77b5caa84b26f7f61e88ef7ea8338ad1a6b95fdca1db7693ca8b13dc95f37078",
+   "bytes": 4649
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261018.csv.gz",
+   "sha256": "90c08e772c9c9b6224c2656ee15376a0f485f5604f99f01f50c601b9938515ed",
+   "bytes": 2983
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261019.csv.gz",
+   "sha256": "3113faafbaa301fbd83ca2eb70a65ccf0cc4f3857b2015bf683a0b7b758a6a2f",
+   "bytes": 4547
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261020.csv.gz",
+   "sha256": "ddb353818b88b1448ffa9dc2db9a2a78da52fbdb30afc2fbeed5c3a0da0b0344",
+   "bytes": 4745
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261021.csv.gz",
+   "sha256": "dd94ba54d21b2beb4a79627a162dc20ac96ba3a1547617b25521e686ebfd684a",
+   "bytes": 4753
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261022.csv.gz",
+   "sha256": "99be4dd416f22fe51785a2a395a5848ebee942abdb09448981125215a3a1ecbe",
+   "bytes": 4793
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261023.csv.gz",
+   "sha256": "cb115ffa1ffb5d3c86550b1138b0f2b8cb0ad8a69a26a5c8fa9a7d7913c585e3",
+   "bytes": 4191
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261027.csv.gz",
+   "sha256": "d1728e237708d76bbc318136b6805b67e4a46508707676ac8fa1c8161a0ddbbc",
+   "bytes": 3142
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261028.csv.gz",
+   "sha256": "d9ed02f40d9d9e4625fb02f6de223aa818d7ad22cac6f25eb30f11c7070172cf",
+   "bytes": 4599
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261029.csv.gz",
+   "sha256": "18667f82cb724a5fbacd5e4931018cbea38d2a4749681fcb0f58e4b15fbd8d33",
+   "bytes": 4524
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261030.csv.gz",
+   "sha256": "bcd7fe089e6dc72d21b656908e448f1e49e0d7d801834358f6151da610820575",
+   "bytes": 3983
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=10/location-5616-20261031.csv.gz",
+   "sha256": "5055292944ad4fd81ed70b384a88a289c380c75af6be8ad9d0770541262a14ae",
+   "bytes": 4403
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261101.csv.gz",
+   "sha256": "d5ab46ab232aad224af43f7f77a19ec5c7c16bc6faf900af536c951e09605414",
+   "bytes": 4550
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261102.csv.gz",
+   "sha256": "2f7ec5f9498e5a618804fe45b1fbc5c10920e1dc2cd66de0cb4c8ae12bc7e91a",
+   "bytes": 4650
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261103.csv.gz",
+   "sha256": "058f7a1aec39799db80bd1b14fca8b413e60b76b1e2800c3c412ff2474909767",
+   "bytes": 2366
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261104.csv.gz",
+   "sha256": "3216ab7bdaace43dd06625277ce1f1ef39d8ae8b083519fb700cde1c90eb3a83",
+   "bytes": 3166
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261105.csv.gz",
+   "sha256": "8039a7939d0ce6375fe00b88b2b0f757e5cbefee91575e704da678d7095149e9",
+   "bytes": 4637
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261106.csv.gz",
+   "sha256": "a5dcc5555b3d3cc2647fe89bff8cb503a9163f959f4d788fbd83c51f01f185a9",
+   "bytes": 4622
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261107.csv.gz",
+   "sha256": "3437741c185d0b717ff13e1065fae2af2e4c3eefdf79caaa7e8805438cb6a8a1",
+   "bytes": 4527
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261108.csv.gz",
+   "sha256": "0f2b5e8de10ba63c16f4373b7f9defc301b6c06f27c76cdadf2767ba9965e6c2",
+   "bytes": 4567
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261109.csv.gz",
+   "sha256": "5252e07913ce4dab0b9875824361e9e09cd45c21e0e03bf20195a4a9d3d85834",
+   "bytes": 4232
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261110.csv.gz",
+   "sha256": "5a077a52b3aca1f23d7373e443aea411e987e32d38925d644c8d00125887406c",
+   "bytes": 4493
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261111.csv.gz",
+   "sha256": "6196518787533080e9709da251f566588938815ebcaa1740b4745b6d9d2e0532",
+   "bytes": 4482
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261112.csv.gz",
+   "sha256": "cb5d128628e711145498d37cb63a2c2982abb8eb03cc9b85ab3550a623311d2f",
+   "bytes": 4579
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261113.csv.gz",
+   "sha256": "d50653d91d596c02aa4d3eec0326a22dfa96380a3dbe1acdfeb3e6cbf8ef514b",
+   "bytes": 4669
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261114.csv.gz",
+   "sha256": "953c48c905b0d437a18ed13912667cf81c8d74f3df165bc41bdc8b4a13094807",
+   "bytes": 4490
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261115.csv.gz",
+   "sha256": "9def347b7516a6f99d3f665b49844955736a5ae85d636a285c11e9b785eb6f47",
+   "bytes": 4607
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261116.csv.gz",
+   "sha256": "9b1dc6e8049f6bdcab53d0bd9cc965f5baf3dd60612869bda61edffea48af5c3",
+   "bytes": 4574
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261117.csv.gz",
+   "sha256": "154213e1976f93a8abf7e346c57f7538ec5e2b7be135a5ccad82e358eebf7d59",
+   "bytes": 4403
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261118.csv.gz",
+   "sha256": "5cb2fe25b2d7562f920b73d7fd30d338a1faf2ac5e86119b9ed646aa0802c96e",
+   "bytes": 4662
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261119.csv.gz",
+   "sha256": "cf8f65be93af904641eeb71ec961277dd4029222d80fa9a5becf321c4d31cef6",
+   "bytes": 4274
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261120.csv.gz",
+   "sha256": "9a6cbf284d0bf85def940c9df2583d9b477c738955e924fd35ebe5089d25f7cb",
+   "bytes": 4592
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261121.csv.gz",
+   "sha256": "5643e4e11c07ef562e76ccf54f84cd38a47c7e2262b5e22d29f1b89460e52e40",
+   "bytes": 4529
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261122.csv.gz",
+   "sha256": "338bfa05facac8203ac2173524991290a9d5dfe33a658b637fe0ef2372e7d40e",
+   "bytes": 4535
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261123.csv.gz",
+   "sha256": "aed5867c554bd6ce03d3e81a56cca227e1442f9103613c2173ee588ed13f3267",
+   "bytes": 4393
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261124.csv.gz",
+   "sha256": "2a5f628790da4fbbb1f3fbf1898ea2c8d837d79b61752904da1e03bb8b9fd9b0",
+   "bytes": 3988
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261125.csv.gz",
+   "sha256": "cd39959e199d9df79b135ac967063ee8635d4880e621bdb5bd888356b84c84ce",
+   "bytes": 4001
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261126.csv.gz",
+   "sha256": "29f120c33dc63fb2eb5bec5674a1c5d155a8ea016a870dd7eb562f8ca3e19cbb",
+   "bytes": 4731
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261127.csv.gz",
+   "sha256": "d86164291a305f84c00fc409a0120810a9f7392943e15029b2a1ae7e255bf605",
+   "bytes": 3914
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261128.csv.gz",
+   "sha256": "43cfba8dcfbb88d2beab11ca465ae1ba59dcc925c111d764bbb3092be049f4a2",
+   "bytes": 1520
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261129.csv.gz",
+   "sha256": "fe0fae4c37bff5850eb05af009ea1b29875be846b949864a16fd18f6aa669ec5",
+   "bytes": 3922
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=11/location-5616-20261130.csv.gz",
+   "sha256": "3f7e244d875bc0b1e3fb417ad1921aa9407a63badf238191ddda9afc9b6c499e",
+   "bytes": 3274
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=12/location-5616-20261201.csv.gz",
+   "sha256": "cd3f50759245a4b6374f61b07549fdd11b3943b675b6a5ab698a2bcc06c9bda7",
+   "bytes": 3228
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=12/location-5616-20261202.csv.gz",
+   "sha256": "8205ca85d6d01f27ebd566a70b9cbb7f189e77db18815935c417147b0a644849",
+   "bytes": 3836
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=12/location-5616-20261203.csv.gz",
+   "sha256": "07bbaab70803f408a22f3388dee1693f290d3270afd51a5164c074eb96bdf84c",
+   "bytes": 3974
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=12/location-5616-20261204.csv.gz",
+   "sha256": "a3bb653660510d8670434e32bde034ea779d52b284883791730f24fabbbadceb",
+   "bytes": 3245
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=12/location-5616-20261205.csv.gz",
+   "sha256": "280aca4de5960c370a109728e9c5881ee203ccf238ebe2c9a9dbda8f0e6425bd",
+   "bytes": 3783
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=12/location-5616-20261206.csv.gz",
+   "sha256": "3db850e2d593c2d6000faaeca5044a4cc39338650ce77e67241fc0038df1a445",
+   "bytes": 1142
+  },
+  {
+   "url": "https://openaq-data-archive.s3.amazonaws.com/records/csv.gz/locationid=5616/year=2026/month=12/location-5616-20261207.csv.gz",
+   "sha256": "104e153303fc24319b85eb8a538d3babcc006ef4c9d1c26ddc4d6bdce9d08d8b",
+   "bytes": 4476
+  }
+ ]
+}

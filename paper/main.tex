@@ -1,0 +1,53 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[section]{placeins}
+\usepackage{caption}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\newtheorem{proposition}{Proposition}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\tr}{\operatorname{tr}}
+\graphicspath{{../figures/}}
+\input{numbers}
+\input{numbers_v1}
+\input{numbers_rev}
+
+\title{\textbf{When does smart sensor placement lose to a uniform grid?}\\[2pt]
+\large Real seasonal winds, low-cost sensor errors, robust design\\ and neural reconstruction for urban PM\textsubscript{2.5} networks}
+\author{Ashish Murarka\\[2pt]
+\small \textit{Jayshree Periwal International School, Jaipur, India} \quad \texttt{amurarka1@jpischool.com}}
+\date{December 2026 \\ \small Version 1 \quad$\cdot$\quad Preprint, not peer-reviewed \\ \small \href{https://doi.org/10.5281/zenodo.25192070}{doi:10.5281/zenodo.25192070}}
+
+\begin{document}
+\maketitle
+
+\input{abstract}
+\input{intro}
+\input{methods}
+\input{results}
+\input{discussion}
+
+\section*{Author contributions and use of AI}
+Ashish Murarka conceived the research question, asked for the tests on real data (the CAMS fields and the Delhi monitors), had the draft reviewed by other AI systems and required every point to be checked before it was adopted, and directed every stage of the study. Claude (Anthropic), an AI assistant, was used under the author's direction to design and run the experiments, write and debug the simulation and analysis code, and draft the text of the manuscript. The author checked the complete paper and takes full responsibility for its content. All code, data and run logs are public (see Code and data availability), so every number can be regenerated.
+
+\section*{Code and data availability}
+Code, downloaded data, results and the \LaTeX{} source are at \url{https://github.com/ashishm9864/pm25-sensor-placement}, and a snapshot of that repository is archived in the same Zenodo record as this preprint (\href{https://doi.org/10.5281/zenodo.25192070}{doi:10.5281/zenodo.25192070}). The code is in \texttt{src/}, with a \texttt{pytest} suite in \texttt{tests/}; every random draw comes from a fixed seed, and the \texttt{README} lists the commands that regenerate every number and figure. Wind and humidity: ERA5 hourly reanalysis through the Open-Meteo archive (CC BY 4.0; generated using Copernicus Climate Change Service information)~\citep{hersbach2020,zippenfenig2023}. PM\textsubscript{2.5}: CAMS global atmospheric composition forecasts through the Open-Meteo Air Quality API (contains Copernicus Atmosphere Monitoring Service information), and Delhi NCR reference-monitor data (CPCB, DPCC, IMD, IITM, UPPCB, HSPCB) from the OpenAQ archive on AWS Open Data~\citep{openaq}; OpenAQ redistributes these data under the terms of the original providers, which ask that they be credited as here. Every download is cached with its URL, retrieval time and SHA-256 checksum. No synthetic data are presented as real.
+
+\input{references}
+
+\appendix
+\input{appendix}
+\input{appendix_extra}
+\end{document}

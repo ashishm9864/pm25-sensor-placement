@@ -1,0 +1,9 @@
+\begin{abstract}
+Indian cities can afford only a few dozen low-cost PM\textsubscript{2.5} sensors, so where they go matters. We ask when the usual data-driven choice, QR pivoting on patterns learned from past pollution maps, beats a plain grid. In a simulated city with real ERA5 wind roses for Delhi and Mumbai and humidity-dependent sensor errors, we compare ten structured placements plus random sites and nine reconstructors over 10 replicates (7 for the network ablation and three newer reconstructors). First, whether placement matters depends on how persistent the sources are. When most pollution hotspots move from day to day, as in our main city, grid and QR are equivalent within $\pm5\%$ in every season, because a real seasonal wind rose already spans many directions. When every source is fixed, the grid's error is \V{emb|ratio|5|delhi_winter|36} times QR's in season, but QR's lead is lost when the wind regime changes. Second, the reconstructor matters more than the sites. A POD prior that uses the measured wind does as well as a physics-informed neural network, and kriging fails mainly because it ignores the wind. Third, the real-data tests are weak. On regional CAMS fields the grid--QR comparison is undetermined, and a greedy minimax design that wins on the design years loses its lead on held-out years. Among 44 Delhi monitors, stations chosen from 2025 data did no better in 2026 than spread-out or random ones, but the monitors are so strongly correlated that this test has little power.
+\end{abstract}
+
+\noindent\textbf{Keywords:} PM\textsubscript{2.5}; sensor placement; low-cost sensors; QR pivoting; proper orthogonal decomposition; optimal experimental design; Delhi.
+
+\noindent\textbf{Licence:} This preprint is distributed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0, \url{https://creativecommons.org/licenses/by/4.0/}); the code is under the MIT licence.
+\medskip
+

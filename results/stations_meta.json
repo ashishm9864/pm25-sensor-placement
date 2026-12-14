@@ -1,0 +1,543 @@
+{
+ "stations": [
+  {
+   "id": 17,
+   "name": "R K Puram, Delhi - DPCC-3379481",
+   "lat": 28.563262,
+   "lon": 77.186937,
+   "valid_hour_frac": 0.859083087512291
+  },
+  {
+   "id": 50,
+   "name": "Punjabi Bagh, Delhi - DPCC-3379482",
+   "lat": 28.674045,
+   "lon": 77.131023,
+   "valid_hour_frac": 0.8439650934119961
+  },
+  {
+   "id": 235,
+   "name": "Anand Vihar, New Delhi - DPCC-3379575",
+   "lat": 28.646835,
+   "lon": 77.316032,
+   "valid_hour_frac": 0.8458087512291053
+  },
+  {
+   "id": 301,
+   "name": "Vikas Sadan, Gurugram - HSPCB-5945694",
+   "lat": 28.4501238,
+   "lon": 77.0263051,
+   "valid_hour_frac": 0.45194198623402165
+  },
+  {
+   "id": 5404,
+   "name": "Pusa, Delhi - IMD-3379470",
+   "lat": 28.639645,
+   "lon": 77.146263,
+   "valid_hour_frac": 0.7699729596853491
+  },
+  {
+   "id": 5541,
+   "name": "Burari Crossing, New Delhi - IMD-3379467",
+   "lat": 28.7256504,
+   "lon": 77.2011573,
+   "valid_hour_frac": 0.8101032448377581
+  },
+  {
+   "id": 5570,
+   "name": "Aya Nagar, New Delhi - IMD-3379471",
+   "lat": 28.474261,
+   "lon": 77.131606,
+   "valid_hour_frac": 0.7750737463126843
+  },
+  {
+   "id": 5586,
+   "name": "Sirifort, Delhi - CPCB-3379479",
+   "lat": 28.5504249,
+   "lon": 77.2159377,
+   "valid_hour_frac": 0.8772123893805309
+  },
+  {
+   "id": 5598,
+   "name": "Sector - 125, Noida, UP - UPPCB-3379526",
+   "lat": 28.5447608,
+   "lon": 77.3231257,
+   "valid_hour_frac": 0.8404006882989183
+  },
+  {
+   "id": 5610,
+   "name": "North Campus, DU, Delhi - IMD-3379468",
+   "lat": 28.6573814,
+   "lon": 77.1585447,
+   "valid_hour_frac": 0.8185840707964602
+  },
+  {
+   "id": 5613,
+   "name": "ITO, New Delhi - CPCB-3379477",
+   "lat": 28.628624,
+   "lon": 77.24106,
+   "valid_hour_frac": 0.8317969518190758
+  },
+  {
+   "id": 5616,
+   "name": "Sector - 62, Noida, UP - IMD-3379473",
+   "lat": 28.6245479,
+   "lon": 77.3577104,
+   "valid_hour_frac": 0.825405604719764
+  },
+  {
+   "id": 5622,
+   "name": "NSIT Dwarka, Delhi - CPCB-3379476",
+   "lat": 28.60909,
+   "lon": 77.0325413,
+   "valid_hour_frac": 0.8238692232055064
+  },
+  {
+   "id": 5626,
+   "name": "DTU, New Delhi - CPCB-3379478",
+   "lat": 28.7500499,
+   "lon": 77.1112615,
+   "valid_hour_frac": 0.866334808259587
+  },
+  {
+   "id": 5627,
+   "name": "CRRI Mathura Road, New Delhi - IMD-3379466",
+   "lat": 28.5512005,
+   "lon": 77.2735737,
+   "valid_hour_frac": 0.8557645034414946
+  },
+  {
+   "id": 5630,
+   "name": "Shadipur, Delhi - CPCB-3379474",
+   "lat": 28.6514781,
+   "lon": 77.1473105,
+   "valid_hour_frac": 0.8487586037364798
+  },
+  {
+   "id": 5634,
+   "name": "Lodhi Road, New Delhi - IMD-3379472",
+   "lat": 28.5918245,
+   "lon": 77.2273074,
+   "valid_hour_frac": 0.7581120943952803
+  },
+  {
+   "id": 5650,
+   "name": "IGI Airport (T3), Delhi - IMD-3379469",
+   "lat": 28.5627763,
+   "lon": 77.1180053,
+   "valid_hour_frac": 0.7727999016715831
+  },
+  {
+   "id": 5665,
+   "name": "Vasundhara, Ghaziabad - UPPCB-3379523",
+   "lat": 28.6603346,
+   "lon": 77.3572563,
+   "valid_hour_frac": 0.8223942969518191
+  },
+  {
+   "id": 6356,
+   "name": "Pusa, Delhi - DPCC-3379541",
+   "lat": 28.639645,
+   "lon": 77.146262,
+   "valid_hour_frac": 0.8784414945919371
+  },
+  {
+   "id": 6358,
+   "name": "Mandir Marg, New Delhi - DPCC-3379480",
+   "lat": 28.636429,
+   "lon": 77.201067,
+   "valid_hour_frac": 0.8266961651917404
+  },
+  {
+   "id": 6359,
+   "name": "IHBAS, Dilshad Garden,New Delhi - CPCB-3379475",
+   "lat": 28.6811736,
+   "lon": 77.3025234,
+   "valid_hour_frac": 0.8470993117010817
+  },
+  {
+   "id": 6924,
+   "name": "Indirapuram, Ghaziabad - UPPCB-3379596",
+   "lat": 28.646233,
+   "lon": 77.358075,
+   "valid_hour_frac": 0.8551499508357916
+  },
+  {
+   "id": 6929,
+   "name": "Major Dhyan Chand National Stadium, Delhi - DPCC-3379510",
+   "lat": 28.611281,
+   "lon": 77.237738,
+   "valid_hour_frac": 0.8720501474926253
+  },
+  {
+   "id": 6931,
+   "name": "Dwarka-Sector 8, Delhi - DPCC -3379507",
+   "lat": 28.5710274,
+   "lon": 77.0719006,
+   "valid_hour_frac": 0.8777040314650935
+  },
+  {
+   "id": 6932,
+   "name": "Alipur, Delhi - DPCC-3379585",
+   "lat": 28.815329,
+   "lon": 77.15301,
+   "valid_hour_frac": 0.8468534906588004
+  },
+  {
+   "id": 6934,
+   "name": "Dr. Karni Singh Shooting Range, Delhi - DPCC-3379506",
+   "lat": 28.498571,
+   "lon": 77.26484,
+   "valid_hour_frac": 0.8659046214355949
+  },
+  {
+   "id": 6936,
+   "name": "Arya Nagar, Bahadurgarh - HSPCB-5911905",
+   "lat": 28.6701,
+   "lon": 76.9254,
+   "valid_hour_frac": 0.497787610619469
+  },
+  {
+   "id": 6938,
+   "name": "Vivek Vihar, Delhi - DPCC-3379520",
+   "lat": 28.672342,
+   "lon": 77.31526,
+   "valid_hour_frac": 0.8601892822025565
+  },
+  {
+   "id": 6957,
+   "name": "Jawaharlal Nehru Stadium, Delhi - DPCC-3379509",
+   "lat": 28.58028,
+   "lon": 77.233829,
+   "valid_hour_frac": 0.8593289085545722
+  },
+  {
+   "id": 6960,
+   "name": "Patparganj, Delhi - DPCC-3379516",
+   "lat": 28.623748,
+   "lon": 77.287205,
+   "valid_hour_frac": 0.8718657817109144
+  },
+  {
+   "id": 6980,
+   "name": "Sector-1, Noida - UPPCB-3379617",
+   "lat": 28.589247,
+   "lon": 77.321962,
+   "valid_hour_frac": 0.836098820058997
+  },
+  {
+   "id": 7005,
+   "name": "Loni, Ghaziabad - UPPCB-3379597",
+   "lat": 28.757294,
+   "lon": 77.278792,
+   "valid_hour_frac": 0.7825712881022615
+  },
+  {
+   "id": 8235,
+   "name": "Jahangirpuri, Delhi - DPCC-3379508",
+   "lat": 28.73282,
+   "lon": 77.170633,
+   "valid_hour_frac": 0.8450712881022615
+  },
+  {
+   "id": 8239,
+   "name": "Okhla Phase-2, Delhi - DPCC-3379513",
+   "lat": 28.530785,
+   "lon": 77.271255,
+   "valid_hour_frac": 0.8736479842674533
+  },
+  {
+   "id": 8365,
+   "name": "Nehru Nagar, Delhi - DPCC-3379514",
+   "lat": 28.56789,
+   "lon": 77.250515,
+   "valid_hour_frac": 0.8837266470009832
+  },
+  {
+   "id": 8472,
+   "name": "Bawana, Delhi - DPCC-3379538",
+   "lat": 28.7762,
+   "lon": 77.051074,
+   "valid_hour_frac": 0.8690388397246804
+  },
+  {
+   "id": 8475,
+   "name": "Sonia Vihar, Delhi - DPCC-3379517",
+   "lat": 28.710508,
+   "lon": 77.249485,
+   "valid_hour_frac": 0.8661504424778761
+  },
+  {
+   "id": 8915,
+   "name": "Wazirpur, Delhi - DPCC-3379519",
+   "lat": 28.699793,
+   "lon": 77.165453,
+   "valid_hour_frac": 0.8733407079646017
+  },
+  {
+   "id": 8917,
+   "name": "Ashok Vihar, Delhi - DPCC-3379505",
+   "lat": 28.695381,
+   "lon": 77.181665,
+   "valid_hour_frac": 0.875798918387414
+  },
+  {
+   "id": 10484,
+   "name": "Sri Aurobindo Marg, Delhi - DPCC-3379540",
+   "lat": 28.531346,
+   "lon": 77.190156,
+   "valid_hour_frac": 0.8654744346116028
+  },
+  {
+   "id": 10485,
+   "name": "Narela, Delhi - DPCC-3379511",
+   "lat": 28.822836,
+   "lon": 77.101981,
+   "valid_hour_frac": 0.8882743362831859
+  },
+  {
+   "id": 10486,
+   "name": "Mundka, Delhi - DPCC-3379539",
+   "lat": 28.684678,
+   "lon": 77.076574,
+   "valid_hour_frac": 0.8727876106194691
+  },
+  {
+   "id": 10488,
+   "name": "Najafgarh, Delhi - DPCC-3379512",
+   "lat": 28.570173,
+   "lon": 76.933762,
+   "valid_hour_frac": 0.8569321533923304
+  },
+  {
+   "id": 10820,
+   "name": "Sector 30, Faridabad - HSPCB-3379650",
+   "lat": 28.4417,
+   "lon": 77.3217,
+   "valid_hour_frac": 0.33972468043264503
+  },
+  {
+   "id": 10825,
+   "name": "Sector-51, Gurugram - HSPCB-3379653",
+   "lat": 28.4227,
+   "lon": 77.0667,
+   "valid_hour_frac": 0.5894174041297935
+  },
+  {
+   "id": 10831,
+   "name": "Rohini, Delhi - DPCC-3379515",
+   "lat": 28.732528,
+   "lon": 77.11992,
+   "valid_hour_frac": 0.8680555555555556
+  },
+  {
+   "id": 10900,
+   "name": "Teri Gram, Gurugram - HSPCB-3379652",
+   "lat": 28.4275,
+   "lon": 77.1465,
+   "valid_hour_frac": 0.4783062930186824
+  },
+  {
+   "id": 10920,
+   "name": "New Industrial Town, Faridabad - HSPCB-3379649",
+   "lat": 28.39072,
+   "lon": 77.30059,
+   "valid_hour_frac": 0.5919985250737463
+  },
+  {
+   "id": 10921,
+   "name": "NISE Gwal Pahari, Gurugram - IMD-3379586",
+   "lat": 28.422681,
+   "lon": 77.148944,
+   "valid_hour_frac": 0.8021755162241888
+  },
+  {
+   "id": 11603,
+   "name": "Chandni Chowk, Delhi - IITM-3379665",
+   "lat": 28.656756,
+   "lon": 77.227234,
+   "valid_hour_frac": 0.772984267453294
+  },
+  {
+   "id": 6148686,
+   "name": "IIT Delhi, Delhi - IITM-6118616",
+   "lat": 28.54246,
+   "lon": 77.191651,
+   "valid_hour_frac": 0.4479473942969518
+  }
+ ],
+ "kept": [
+  17,
+  50,
+  235,
+  5541,
+  5570,
+  5586,
+  5598,
+  5610,
+  5613,
+  5616,
+  5622,
+  5626,
+  5627,
+  5630,
+  5634,
+  5650,
+  5665,
+  6356,
+  6358,
+  6359,
+  6924,
+  6929,
+  6931,
+  6932,
+  6934,
+  6938,
+  6957,
+  6960,
+  6980,
+  7005,
+  8235,
+  8239,
+  8365,
+  8472,
+  8475,
+  8915,
+  8917,
+  10484,
+  10485,
+  10486,
+  10488,
+  10831,
+  10921,
+  11603
+ ],
+ "sites": {
+  "qr|8": [
+   5630,
+   7005,
+   5626,
+   5598,
+   6359,
+   5665,
+   6932,
+   5586
+  ],
+  "aopt|8": [
+   10831,
+   8365,
+   7005,
+   50,
+   5626,
+   5665,
+   6359,
+   10921
+  ],
+  "spread|8": [
+   5541,
+   5610,
+   10921,
+   6957,
+   6931,
+   5627,
+   5626,
+   235
+  ],
+  "qr|12": [
+   5630,
+   6359,
+   7005,
+   5622,
+   5598,
+   5626,
+   6924,
+   5665,
+   8235,
+   8915,
+   6932,
+   6931
+  ],
+  "aopt|12": [
+   10831,
+   8365,
+   7005,
+   50,
+   5626,
+   5665,
+   6359,
+   10921,
+   5630,
+   5586,
+   5598,
+   6932
+  ],
+  "spread|12": [
+   5626,
+   50,
+   5586,
+   10488,
+   8475,
+   11603,
+   235,
+   8239,
+   6931,
+   10921,
+   8917,
+   6957
+  ],
+  "qr|16": [
+   5630,
+   6359,
+   5622,
+   7005,
+   5598,
+   11603,
+   5626,
+   5665,
+   6924,
+   10486,
+   8235,
+   10485,
+   235,
+   8915,
+   17,
+   6356
+  ],
+  "aopt|16": [
+   10831,
+   8365,
+   7005,
+   50,
+   5626,
+   5665,
+   6359,
+   10921,
+   5630,
+   5586,
+   5598,
+   6932,
+   5622,
+   8475,
+   6924,
+   8472
+  ],
+  "spread|16": [
+   6931,
+   6932,
+   5586,
+   5626,
+   5630,
+   10921,
+   8917,
+   6924,
+   10486,
+   6980,
+   6938,
+   5613,
+   10488,
+   6957,
+   8475,
+   8239
+  ]
+ },
+ "design_noise_s2": 333.88958626125424
+}

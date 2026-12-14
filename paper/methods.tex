@@ -1,0 +1,142 @@
+% ---- v3 methods sections (draft; results, abstract and discussion are written after the real runs) ----
+\section{Problem setup}\label{sec:setup}
+
+\paragraph{Transport model.} The steady PM\textsubscript{2.5} concentration $c(\mathbf{x})$ over a $10\times10$\,km city obeys
+\begin{equation}
+\mathbf{v}\cdot\nabla c-\kappa\nabla^2 c+\lambda c=s(\mathbf{x}),\qquad \mathbf{x}\in\R^2,
+\label{eq:adr}
+\end{equation}
+with wind $\mathbf{v}$ (km/h), eddy diffusivity $\kappa=0.2$\,km$^2$/h (about 56\,m$^2$/s), a loss rate $\lambda=1$\,h$^{-1}$ and emissions $s$. Horizontal ventilation is already carried by the wind and the open boundary, and deposition of PM\textsubscript{2.5} takes days, so $\lambda$ stands for loss through the top of the mixed layer (venting and entrainment). Both constants are our order-of-magnitude choices, not measured values; Section~\ref{sec:robust} varies $\kappa$ from 0.05 to 1\,km$^2$/h and $\lambda$ from 0.25 to 2\,h$^{-1}$, and Section~\ref{sec:stress} perturbs $\kappa$ by factors of 0.5 and 3. The domain is open: pollution carried out of the city does not come back. The free-space solution is the convolution $c=G*s$ with
+\begin{equation}
+G(\mathbf{x})=\frac{1}{2\pi\kappa}\exp\!\Big(\frac{\mathbf v\cdot\mathbf x}{2\kappa}\Big)K_0(k|\mathbf x|),\qquad k^2=\frac{|\mathbf v|^2}{4\kappa^2}+\frac{\lambda}{\kappa},
+\label{eq:green}
+\end{equation}
+where $K_0$ is the modified Bessel function of the second kind, which diverges logarithmically at $\mathbf x=0$. We therefore average $G$ over each cell of the $64\times64$ grid rather than sampling it at cell centres ($h=156$\,m; $4\times4$ sub-cells, refined to $16\times16$ within three cells of the source, where the singularity dominates) and apply it by zero-padded FFT convolution on a $128\times128$ array, which is a linear, not circular, convolution. One map costs 0.15\,ms once the kernel for its wind is built (14\,ms).
+
+\paragraph{Why the boundary matters.} An FFT solver of~\eqref{eq:adr} on a periodic grid is the easy choice, but on it a plume leaving the city on one side re-enters on the other, which no real city sees. Every result in this paper comes from the open-boundary solver, and a periodic solver is kept only as a control. Five tests check it: the kernel integrates to $1/\lambda$ within 0.5\%; a source 1\,km from the eastern edge under an eastward wind puts less than $10^{-8}$ of its peak on the western edge (the periodic control puts more than $10^{-2}$ there); an independent conservative upwind finite-volume solver with inflow and outflow boundaries converges to the Green's-function solution as the grid is refined; that solver conserves mass to $10^{-10}$; and halving $h$ changes the Green's-function maps by less than 2\%.
+
+\paragraph{Emissions.} Every map has two fixed hotspots, an industrial area at $(3,4)$\,km and a highway junction at $(7,6)$\,km, three hotspots at random positions (Gaussians of width 0.3\,km, strengths from $U[0.5,2]$) and a uniform area source from $U[0.02,0.06]$ for diffuse residential emissions. Concentrations are in arbitrary units. Figure~\ref{fig:setup}b shows one Delhi-winter map.
+
+\paragraph{Real winds.} Each map gets one steady wind drawn from a seasonal wind rose (Figure~\ref{fig:setup}a) built from hourly ERA5 reanalysis~\citep{hersbach2020} at 10\,m for 2022--2024, retrieved through the Open-Meteo archive~\citep{zippenfenig2023}: Delhi (28.61\,N, 77.21\,E) in winter (December--January), post-monsoon (October--November) and monsoon (July--August), and Mumbai (19.08\,N, 72.88\,E) over all months. A rose has 36 direction sectors and five speed classes; each bin is represented by its sector centre and the mean speed of its hours. Rotated copies of the Delhi winter rose (by $30^\circ$, $60^\circ$, $90^\circ$ and $180^\circ$) give a controlled shift with every other property held fixed.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_setup.png}
+\caption{The test problem. (a) ERA5 wind roses, 2022--2024: share of hours from each $10^\circ$ sector (direction the wind comes from). (b) One Delhi-winter test map with the 36 sites chosen by the grid, QR and Algorithm~1 in replicate 0. Plumes leave the city through the open boundary.}
+\label{fig:setup}
+\end{figure}
+
+\paragraph{Low-cost sensor errors.} Optical PM sensors read high in humid air because particles take up water. We model a reading as
+\begin{equation}
+r_i=g_i\,f(\mathrm{RH};\kappa_{\mathrm h,i})\,c(\mathbf x_i)\,(1+0.1\,\epsilon_i)+b\,\epsilon_i',\qquad f(\mathrm{RH};\kappa_{\mathrm h})=1+\frac{\kappa_{\mathrm h}/1.65}{1/a_w-1},
+\label{eq:sensor}
+\end{equation}
+the $\kappa$-K\"ohler growth factor of Crilley et al.~\citep{crilley2018}, with water activity $a_w=\mathrm{RH}$ capped at 0.95, per-unit gain $g_i\sim\mathcal N(1,0.1^2)$ and hygroscopicity $\kappa_{\mathrm h,i}\sim\mathcal N(0.4,0.1^2)$ (the $\kappa$ of $\kappa$-K\"ohler theory, written $\kappa_{\mathrm h}$ here to keep it apart from the diffusivity $\kappa$) fixed for the life of each unit, multiplicative noise $\epsilon_i$, a noise floor $b$ of 5\% of the mean training concentration and independent standard normal $\epsilon_i,\epsilon_i'$. The network operator applies the nominal correction $y_i=r_i/f(\mathrm{RH};0.4)$, so what remains is a unit-to-unit error that grows with humidity: its standard deviation is 15\% at 40\% RH and 22\% at 90\% RH. Relative humidity for each map is drawn from the hourly ERA5 2\,m humidity of the same city and season. No reconstructor is told the true noise level, but they do not meet it on equal terms: the Bayesian reconstructors and kriging assume independent errors of a single variance, whereas the networks are trained on readings drawn from~\eqref{eq:sensor} and can learn its humidity-dependent, unit-to-unit structure.
+
+\paragraph{Metric.} For a regime $k$ with test maps $\mathbf x_1,\dots,\mathbf x_m$ and mean map $\boldsymbol\mu_k$ we report the ratio-of-means normalised error
+\begin{equation}
+\varepsilon_k=\sqrt{\frac{\sum_{j}\|\hat{\mathbf x}_j-\mathbf x_j\|^2}{\sum_j\|\mathbf x_j-\boldsymbol\mu_k\|^2}}
+\label{eq:metric}
+\end{equation}
+everywhere. Reporting the regime's own mean map, which no method knows, scores $\varepsilon_k=1$.
+
+\section{Methods}\label{sec:methods}
+
+\paragraph{Patterns from past maps.} Training maps $\mathbf x_1,\dots,\mathbf x_n$ (Delhi winter, $n=2{,}000$) give the mean $\boldsymbol\mu$ and, by SVD of the centred maps, orthonormal patterns $\Psi=[\boldsymbol\psi_1,\boldsymbol\psi_2,\dots]$ with variances $\lambda_1\ge\lambda_2\ge\dots$; $\Psi_r$ holds the first $r$. Sites are chosen from 1,024 candidate cells (every second cell in each direction), and $C$ selects their rows.
+
+\paragraph{Placements.} All eleven methods (ten structured placements plus random sites) use only training maps or model runs:
+\begin{itemize}\itemsep1pt
+\item \textbf{QR}: the first $p$ column pivots of $\Psi_p^\top$~\citep{manohar2018,drmac2016}.
+\item \textbf{TPGR}: the noise-aware two-point greedy optimiser of PySensors~\citep{klishin2023,karnik2025}, with the first 64 patterns and the design noise below. (PySensors' GQR reduces to QR when no region constraints are set, so it adds nothing here.)
+\item \textbf{A-optimal}: greedy minimisation of the posterior trace of 256 pattern coefficients with design noise $\sigma_d^2=0.15^2\,\overline{c^2}+b^2$, the nominal 15\% error of a corrected sensor~\citep{alexanderian2021,krause2008}. We use the A-criterion rather than D-optimal or mutual-information design~\citep{krause2008} because it minimises the expected squared reconstruction error, which is what the metric~\eqref{eq:metric} scores.
+\item \textbf{Gumbel-softmax}: a concrete selector~\citep{abid2019,jang2017,maddison2017}: $p$ softmax slots over the candidates, sampled with Gumbel noise at a temperature annealed from 2 to 0.05 over 3,000 Adam steps, trained jointly with a linear decoder on training maps with 15\% multiplicative noise; each slot's arg-max gives a site.
+\item \textbf{Grid}: a $\sqrt p\times\sqrt p$ lattice. \textbf{Random}: uniform candidates.
+\item \textbf{Hybrid $f$}: exactly $\mathrm{round}(fp)$ space-filling anchors (Lloyd iterations to a centroidal Voronoi layout) for $f=25\%,50\%,75\%$, then A-optimal sites conditioned on the anchors.
+\item \textbf{Minimax} (Algorithm~\ref{alg:minimax}), designed from model runs of Delhi's three seasons, and \textbf{minimax, wind statistics only}, designed from runs that use the same seasonal roses but replace the emission inventory by five hotspots at random positions.
+\end{itemize}
+
+\paragraph{Reconstructors.} Each deployment is paired with six reconstructors.
+(i) \emph{Least squares} on $\Psi_p$ (gappy POD~\citep{everson1995}).
+(ii) \emph{Bayes, spec noise}: the posterior mean with 256 patterns,
+\begin{equation}
+\hat{\mathbf x}=\boldsymbol\mu+K(\mathbf y-C\boldsymbol\mu),\qquad K=\Psi\Lambda A^\top(A\Lambda A^\top+\sigma^2I)^{-1},\quad A=C\Psi,
+\label{eq:bayes}
+\end{equation}
+with $\sigma^2=\sigma_d^2$ from the sensor specification.
+(iii) \emph{Bayes, empirical Bayes}: \eqref{eq:bayes} with $\Lambda$ scaled by $\alpha$ and $(\alpha,\sigma^2)$ chosen to maximise the Gaussian marginal likelihood of the deployment's readings alone.
+(iv) \emph{Kriging}: ordinary kriging of anomalies about $\boldsymbol\mu$ with a Mat\'ern-3/2 covariance~\citep{stein1999}, its variance, length scale and nugget fitted by restricted maximum likelihood on the readings alone.
+(v) \emph{Voronoi-CNN}~\citep{fukami2021}: the readings are painted onto their Voronoi cells and stacked with a sensor mask; a U-Net~\citep{ronneberger2015} with 428,753 parameters maps these two images to the field. One network per replicate serves every deployment: half of its training samples use the deployments being evaluated, half fresh random layouts, all with readings drawn from the sensor model~\eqref{eq:sensor}.
+(vi) \emph{PI-VCNN}: the same network with two more input channels holding the measured wind, trained with an added penalty on the finite-difference residual of~\eqref{eq:adr} (weight 0.1, normalised by the source energy). The penalty uses the training maps' known emissions; at test time the network needs only readings and wind. On exact maps the finite-difference residual is 5.9\% of the source, which is the floor of this penalty; the weight 0.1 was chosen once and not tuned.
+Both networks train for 30 epochs with Adam and a one-cycle learning-rate schedule (peak $2\times10^{-3}$, batch 32). Training on the deployments being evaluated is not leakage: no test map is ever seen, and the networks, like the Bayesian reconstructors, are fitted for the layout that will be deployed.
+
+Three further reconstructors are given what the PI-VCNN is given, the readings and each map's measured wind, so that its gain can be compared with classical methods that use the same information.
+(vii) \emph{Wind-matched POD}: \eqref{eq:bayes} with a prior (mean and patterns) built from the 300 training maps whose wind vector is closest to the test map's, and $\sigma^2$ from (iii).
+(viii) \emph{Wind-aligned kriging}: as (iv), but the Mat\'ern distance is anisotropic, $d^2=(\Delta_\parallel/\ell_\parallel)^2+(\Delta_\perp/\ell_\perp)^2$, with $\Delta_\parallel$ along each map's wind and $\Delta_\perp$ across it; the variance, both lengths and the nugget are fitted by restricted maximum likelihood.
+(ix) \emph{Green's-function GP}: a Gaussian prior whose covariance is the transport model itself. A source anomaly with Gaussian spatial correlation (width $\sqrt2\times0.3$\,km, the emission blobs' width) is pushed through the open-boundary Green's operator $G_{\mathbf v}$ of the map's wind, giving the covariance $\tau^2 G_{\mathbf v}\Sigma_s G_{\mathbf v}^\top$ plus a nugget; $\tau^2$ and the nugget are fitted by restricted maximum likelihood, with a constant offset per map as in kriging. It uses the nominal $\kappa$ and $\lambda$.
+
+\section{Pre-deployment risk and Algorithm 1}\label{sec:theory}
+
+Let $\Sigma_k=\E_k[(\mathbf x-\boldsymbol\mu)(\mathbf x-\boldsymbol\mu)^\top]$ be the second moment of regime $k$ about the training mean. For any linear reconstructor $\hat{\mathbf x}=\boldsymbol\mu+K(\mathbf y-C\boldsymbol\mu)$ and noise of variance $\sigma^2$,
+\begin{equation}
+R_k(S)=\E_k\|\hat{\mathbf x}-\mathbf x\|^2=\big\|(I-KC)\Sigma_k^{1/2}\big\|_F^2+\sigma^2\|K\|_F^2 .
+\label{eq:risk}
+\end{equation}
+$R_k$ depends on the future regime only through $\Sigma_k$, which can be estimated from an ensemble of model runs under that regime's wind rose, before any sensor exists. Writing $\Sigma_k\approx U_kU_k^\top$ with $U_k$ the centred run matrix scaled by $1/\sqrt{m}$, and $K$ as in~\eqref{eq:bayes}, every term reduces to products of $r\times p$ and $p\times m$ matrices.
+
+\begin{algorithm}[t]
+\caption{Greedy minimax robust placement}\label{alg:minimax}
+\begin{algorithmic}[1]
+\Require patterns $\Psi$, variances $\Lambda$, design noise $\sigma_d^2$, run matrices $U_1,\dots,U_K$ with regime variances $v_k$, candidates $\mathcal C$, budget $p$
+\State $S\gets\emptyset$
+\For{$t=1,\dots,p$}
+  \For{each $i\in\mathcal C\setminus S$}
+     \State $\rho_i\gets\max_k R_k(S\cup\{i\})/v_k$ \Comment{rank-one update of~\eqref{eq:risk}}
+  \EndFor
+  \State $S\gets S\cup\{\arg\min_i\rho_i\}$
+\EndFor
+\State \Return $S$
+\end{algorithmic}
+\end{algorithm}
+
+Adding a site changes $K$ completely, but the Schur complement of $A\Lambda A^\top+\sigma^2I$ updates every term of~\eqref{eq:risk} by rank-one corrections, so one step over all 1,024 candidates and three regimes costs about as much as a few matrix products. On a test with two regimes the incremental risk matches a direct evaluation to eight digits, and~\eqref{eq:risk} matches Monte Carlo reconstruction errors within 0.1\%. Normalising by each regime's variance $v_k$ keeps a regime with large concentrations from dominating the maximum.
+
+\subsection*{Error decomposition}
+Equation~\eqref{eq:risk} splits further. Write a centred map as $\Psi_r\mathbf a+\mathbf r_\perp$ with $\Psi_r^\top\mathbf r_\perp=0$.
+
+\begin{proposition}[Least squares]\label{prop:ls}
+If $C\Psi_r$ has full column rank, $\hat{\mathbf a}=(C\Psi_r)^+(\mathbf y-C\boldsymbol\mu)$ gives
+$\E_{\mathbf n}\|\hat{\mathbf x}-\mathbf x\|^2=\|\mathbf r_\perp\|^2+\|(C\Psi_r)^+C\mathbf r_\perp\|^2+\sigma^2\|(C\Psi_r)^+\|_F^2$: truncation, aliasing and noise amplification.
+\end{proposition}
+
+\begin{proposition}[Bayesian]\label{prop:bayes}
+For~\eqref{eq:bayes} with $r$ patterns,
+$\E_{\mathbf n}\|\hat{\mathbf x}-\mathbf x\|^2=\|\mathbf r_\perp\|^2+\|(K'A-I)\mathbf a+K'C\mathbf r_\perp\|^2+\sigma^2\|K'\|_F^2$, where $K'=\Psi_r^\top K$, and $I-K'A=P\Lambda^{-1}$ with $P$ the posterior covariance.
+\end{proposition}
+
+Both follow from splitting the error into a part inside the span of $\Psi_r$ and a part orthogonal to it (proofs in Appendix~\ref{app:proofs}). They name the three ways a deployment fails: energy outside the patterns (the \emph{tail}), tail energy aliased into the patterns, and noise. Section~\ref{sec:headtail} measures the tail directly for every reconstructor, including the networks, which these formulas do not cover.
+
+\section{Experimental design}\label{sec:design}
+
+\paragraph{Replicates.} Every setting of the main benchmark is repeated in $N=10$ independent replicates (the later checks use fewer, as stated with each). A replicate draws new training maps (2,000, Delhi winter), new model runs for design (200 per Delhi season), new test maps (300 per regime), a new batch of 64 physical sensor units and new noise, and trains its own Gumbel selectors and networks. Within a replicate all placements see the same units and noise draws (common random numbers), so differences between placements are not noise in the readings. We report means over replicates with $t$-based 95\% confidence intervals.
+
+\paragraph{Test regimes.} Eight regimes, 300 maps each: Delhi winter (the training season, new maps), Delhi winter rotated by $30^\circ$, $60^\circ$, $90^\circ$ and $180^\circ$, Delhi post-monsoon, Delhi monsoon and Mumbai. Budgets are $p=16$, 36 and 64 sensors, which gives $11\times3\times8\times6=1{,}584$ deployment--regime--reconstructor combinations per replicate.
+
+\paragraph{Stress test of the risk formula.}\label{sec:stress} For every deployment and regime we predict the error of the Bayes (spec noise) reconstructor from~\eqref{eq:risk}, with $\Sigma_k$ estimated from 200 runs of a \emph{surrogate} model, and compare it with the error measured on the 300 test maps with realistic sensor errors. Six surrogates: the exact model; $\kappa$ halved; $\kappa$ tripled; the highway junction missing from the inventory; the wind rose coarsened to eight sectors with one mean speed each; and wind statistics only, where the rose is right but the inventory is replaced by five hotspots at random positions. We score each surrogate by the rank correlation between predicted and measured errors across the 11 placements, by how often it makes the right call between grid and QR, and by the absolute error of its prediction.
+
+\paragraph{Real-data test.} PM\textsubscript{2.5} from the CAMS global atmospheric composition forecasts at $0.4^\circ$ (about 45\,km), retrieved through the Open-Meteo Air Quality API~\citep{openmeteoaq}, whose archive starts in August 2022. This is the operational analysis-and-forecast product, not the CAMS reanalysis (EAC4, about $0.75^\circ$), although both come from ECMWF's IFS-based CAMS modelling and data-assimilation system~\citep{inness2019}. We use it on a $16\times16$ grid over the Indo-Gangetic Plain (24--30\,N, 74--80\,E), averaged to daily means. Design data come from August 2022 to July 2024: POD training on the 124 winter (December--January) days, and the minimax regimes from those days plus 121 monsoon (July--August) and 122 post-monsoon (October--November) days. Tests use only later days, through November 2026: the winters of 2024--25 and 2025--26 (124 days), the monsoon days of August 2024 and July--August 2025 and 2026 (155 days), and the post-monsoon months of 2024--2026 (183 days). Budgets are 9, 16 and 25 sites among 256 cells, with the sensor error model of~\eqref{eq:sensor} (humidity from ERA5 Delhi of the same season, a 2\,\textmu g/m$^3$ floor). Replicates bootstrap the training days and redraw units and noise. With only 124 winter training days, we do not train the networks on CAMS. CAMS fields are model analyses, not observations; we use them because a reconstruction benchmark needs the complete true field. Algorithm~\ref{alg:minimax} is run with each design season's raw second moments and, to test whether short records are what limits it, with each season's covariance replaced by its Ledoit--Wolf or oracle-approximating-shrinkage estimate~\citep{ledoit2004,chen2010} (the season's mean offset and variance kept). We also compare how far each season's second-moment matrix moves between the design and test years (relative Frobenius distance) with how far it moves when the design days are resampled.
+
+\paragraph{Mechanism checks.} Two cheap checks use the exact risk~\eqref{eq:risk} of the Bayesian reconstructor with additive noise, so that no network or sensor model is involved. (i) \emph{Sensor quality}: for each replicate's training maps (rebuilt from the same seed), QR, grid and A-optimal sites are scored under all eight regimes with noise of 1\%, 5\% and 15\% of the RMS concentration; A-optimal sites are redesigned at each level. (ii) \emph{Breadth of the wind rose}: the real Delhi winter rose is compared with a narrowed rose that keeps the same hourly speeds but draws every direction from a Gaussian of $20^\circ$ around the rose's mean direction (a narrow, idealised control), each with 2,000 training maps and 300 test maps per rotation ($0^\circ$, $90^\circ$, $180^\circ$), at 1\% noise, over 10 replicates.
+
+\paragraph{Network ablation and a new city.} In the first \V{v1_reps} of the ten replicates (0 to 6; training four networks per replicate on two CPU cores limits the number, and which replicates were run never depended on their results) the U-Net is also trained four ways from the replicate's seed: with neither the wind channels nor the physics penalty (the Voronoi-CNN), with the wind channels only, with the penalty only, and with both (the PI-VCNN). A ninth test regime, the \emph{relocated city}, keeps Delhi's winter winds and humidity but moves both fixed hotspots, to $(6.5,2.0)$ and $(2.5,7.5)$\,km, and raises $\kappa$ to 0.3\,km$^2$/h. No placement, prior or network is designed or trained on it. These runs regenerate each replicate's training maps, test maps, sensor units and noise from the seeds of the main benchmark, so they are paired with it: the empirical-Bayes errors agree to within a relative \V{v1_pairing}. Reconstructors (vii)--(ix) are run on the same replicates at $p=36$ (wind-matched POD at every budget).
+
+\paragraph{Calibration.} A city may want to know not only its best estimate but how sure it is, for example whether a limit was exceeded. For the five Gaussian reconstructors (iii), (iv), (vii)--(ix) at $p=36$ we score the posterior of the noise-free field: the share of cells and maps inside the central 90\% interval, and the exceedance probability $P(c>t)$, with $t$ the 90th percentile of the training concentrations, by its Brier skill score against the training base rate of 10\% and its expected calibration error over ten probability bins.
+
+\paragraph{Emission persistence.} The main city has two hotspots at fixed sites and three at random positions on every map. A further check puts 0, 2 or all 5 hotspots at fixed sites (adding fixed sites at $(2.0,7.5)$, $(8.0,2.5)$ and $(5.0,1.5)$\,km), so that with all five fixed only the strengths and the background vary. It scores QR, TPGR, A-optimal, grid, hybrid 50\% and random sites at $p=36$, in Delhi winter, after $90^\circ$ and $180^\circ$ turns and in the monsoon, in two ways: through the full benchmark (the main benchmark's seeds, training and test maps, the sensor model~\eqref{eq:sensor} and empirical-Bayes POD; with 2 fixed hotspots it reproduces the saved main-benchmark errors to within $10^{-6}$), and by the exact risk~\eqref{eq:risk} of Bayesian POD with additive specification noise, which isolates the effect of the patterns. Both use 10 replicates.
+
+\paragraph{A fairer least-squares baseline.} Least squares with $r=p$ patterns solves a square system. We also ran it with $r=p/2$ on the ten benchmark replicates, regenerated from their seeds (the empirical-Bayes errors match the saved runs to within $3\times10^{-5}$).
+
+\paragraph{Equivalence.} To claim that two placements are equal, rather than only not significantly different, we use two one-sided paired tests on the log of the grid-over-QR ratio over replicates, with a margin of $\pm5\%$: the two are called equivalent when the 90\% confidence interval of the ratio lies inside $[1/1.05,\,1.05]$.
+
+\paragraph{Robustness checks.} (i) \emph{Transport parameters}: the exact risk~\eqref{eq:risk} of the Bayesian reconstructor (no networks) for $\kappa\in\{0.05,0.1,0.2,0.5,1\}$\,km$^2$/h and $\lambda\in\{0.25,0.5,1,2\}$\,h$^{-1}$, three replicates each, with five structured placements (QR, TPGR, A-optimal, grid, hybrid 50\%) and random sites, in Delhi winter, after rotations of $90^\circ$ and $180^\circ$, and in the monsoon. (ii) \emph{Siting}: every grid site moved by 200--500\,m in a random direction, 20 draws per grid and setting. (iii) \emph{Wind history}: maps from time-dependent transport driven by the real hourly ERA5 winds, paired with steady maps for the final hour's wind and the same sources. The unsteady solver advances~\eqref{eq:adr} with $\partial c/\partial t$ added exactly in Fourier space in 10-minute steps, in a 40\,km periodic box whose outer part is an absorbing sponge, so plumes that leave the city do not return; under a constant wind it matches the steady open-boundary solution to 1\%. Maps carry 6\,h of wind history at $\lambda=1$\,h$^{-1}$ (5 replicates) and 18\,h at $\lambda=0.25$\,h$^{-1}$ (3 replicates), where a map remembers about four hours of wind instead of one.
+
+\paragraph{Real monitors.} The last test uses no model at all. We take PM\textsubscript{2.5} (15-minute values, averaged to hours) from the reference monitors of Delhi NCR (CPCB, DPCC, IMD and IITM, and the Uttar Pradesh and Haryana pollution control boards) from the OpenAQ archive on AWS Open Data~\citep{openaq}. The archive holds this network from February 2025, so stations are chosen on 2025 and tested on 2026 (to 10 December). Values at or below zero or above 1,000\,\textmu g/m$^3$ and flat runs of eight or more identical hours are removed; a day with at least 18 valid hours gives a daily mean; \V{v1_st|n_kept} of the \V{v1_st|n_probed} monitors have at least 70\% valid hours and distinct coordinates. From 2025 alone we build the station prior (mean and covariance of the daily vectors; gaps filled by iterative PCA for the prior only) and choose $p=8$, 12 or 16 stations by QR, by A-optimal design, by spreading them out (the station nearest each $k$-means centre of the coordinates, the analogue of a grid) and at random (100 draws). Each 2026 day, the chosen stations' readings reconstruct the held-out stations with empirical-Bayes POD and with kriging on the station coordinates. The error is~\eqref{eq:metric} over held-out station-days, normalised by each held-out station's own mean in the season, with 95\% intervals from 1,000 bootstrap resamples of the days; calibration uses India's 24-hour standard, 60\,\textmu g/m$^3$, as the threshold.

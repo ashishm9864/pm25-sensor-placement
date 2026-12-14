@@ -1,0 +1,17 @@
+[rep 4] training maps and placements reloaded 10s
+[rep 4] cnn_none trained (428,753 params, final loss 0.2149) 532s
+[rep 4] cnn_wind trained (428,897 params, final loss 0.2038) 1061s
+[rep 4] cnn_phys trained (428,753 params, final loss 0.2550) 1513s
+[rep 4] cnn_both trained (428,897 params, final loss 0.2533) 1988s
+[rep 4] regime delhi_winter done 2212s (max pairing difference so far 1.3e-07)
+[rep 4] regime delhi_monsoon done 2398s (max pairing difference so far 1.7e-07)
+[rep 4] regime delhi_postmonsoon done 2555s (max pairing difference so far 1.7e-07)
+[rep 4] regime mumbai_all done 2713s (max pairing difference so far 1.7e-07)
+[rep 4] regime winter_rot30 done 2864s (max pairing difference so far 1.8e-07)
+[rep 4] regime winter_rot60 done 3020s (max pairing difference so far 1.8e-07)
+[rep 4] regime winter_rot90 done 3171s (max pairing difference so far 2.1e-07)
+[rep 4] regime winter_rot180 done 3328s (max pairing difference so far 2.1e-07)
+[rep 4] regime relocated_city done 3499s (max pairing difference so far 2.1e-07)
+[rep 4] finished in 3499s
+[rep 4] add-on done; starting exact-variance Green calibration
+[rep 4] exact Green calibration done 600s
